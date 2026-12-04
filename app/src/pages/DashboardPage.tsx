@@ -1,6 +1,7 @@
 import React from 'react';
 import { Link } from 'react-router-dom';
 import { useScenario } from '../context/ScenarioContext';
+import { DailySummaryCard } from '../components/DailySummaryCard';
 import {
   AssigneeChip,
   AssignMenuButton,
@@ -31,7 +32,9 @@ export const DashboardPage: React.FC = () => {
   const themes = brief.what_happened.filter((t) => isItemActive(t.id, t.evidence));
 
   return (
-    <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
+    <div className="flex flex-col gap-6">
+      <DailySummaryCard />
+      <div className="grid grid-cols-1 lg:grid-cols-2 gap-6 items-stretch">
       {/* PANEL 1: Top Work Today */}
       <section className="rounded-xl border border-outline-variant bg-surface-container-lowest p-5 flex flex-col gap-4">
         <header className="flex items-center justify-between gap-2 pb-3 border-b border-outline-variant/60">
@@ -354,6 +357,7 @@ export const DashboardPage: React.FC = () => {
           })}
         </ul>
       </section>
+      </div>
     </div>
   );
 };

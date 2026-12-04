@@ -433,3 +433,80 @@ test('snoozeUnsnoozeAndCountsConsistency: Snooze and Unsnooze work on Dashboard,
   await page.getByRole('button', { name: 'Unsnooze' }).click();
   await expect(sidebarBadge).toHaveText('11');
 });
+
+test('dailySummaryAiAndGroundingAndStaleness: mocked AI response, uncited stripping, and out-of-date notice after Mark done', async ({ page }) => {
+  let apiCalls = 0;
+  await page.route('**/api/daily-summary', async (route) => {
+    apiCalls += 1;
+    await route.fulfill({
+      status: 200,
+      contentType: 'application/json',
+      body: JSON.stringify({
+        fallback: false,
+        source: 'ai',
+        summary: {
+          sentences: [
+            { text: 'Maya Chen has Payments API PR #482 ready for review.', itemIds: ['rw-tw-1'] },
+            { text: 'This uncited hallucination must be stripped.', itemIds: [] },
+            { text: 'Devon Brooks is blocked waiting on CloudSec.', itemIds: ['rw-blk-1'] },
+          ],
+          bullets: [
+            { text: 'Review Payments API PR #482.', itemIds: ['rw-tw-1'] },
+            { text: 'Follow up with Devon Brooks on SEC-209.', itemIds: ['rw-blk-1'] },
+            { text: 'Check Auth Token Rotation PLAT-814.', itemIds: ['rw-tw-2'] },
+          ],
+        },
+      }),
+    });
+  });
+
+  await page.goto('/');
+  await page.evaluate(() => localStorage.clear());
+  await page.reload();
+  const summaryCard = page.getByRole('region', { name: 'Your day in brief' });
+  await expect(summaryCard).toBeVisible();
+  await expect(summaryCard.getByText('AI-generated')).toBeVisible();
+  await expect(summaryCard.getByText('Maya Chen has Payments API PR #482 ready for review.')).toBeVisible();
+  await expect(summaryCard.getByText('This uncited hallucination must be stripped.')).toHaveCount(0);
+  await expect(summaryCard.getByRole('link', { name: /GitHub • PR #482/i }).first()).toBeVisible();
+  const callsBeforeMarkDone = apiCalls;
+  expect(callsBeforeMarkDone).toBeGreaterThanOrEqual(1);
+
+  // Mark an item done -> shows "Summary may be out of date." without silently re-calling the API
+  const topWorkSection = page.locator('section', { has: page.getByRole('heading', { name: 'Top Work Today' }) });
+  await topWorkSection.getByRole('button', { name: /Mark done/i }).first().click();
+  await expect(summaryCard.getByText('Summary may be out of date.')).toBeVisible();
+  expect(apiCalls).toBe(callsBeforeMarkDone);
+
+  // Clicking Regenerate calls the API and clears the out-of-date notice
+  await summaryCard.getByRole('button', { name: 'Regenerate' }).click();
+  await expect(summaryCard.getByText('Summary may be out of date.')).toHaveCount(0);
+  expect(apiCalls).toBe(callsBeforeMarkDone + 1);
+});
+
+test('dailySummaryFallbacks: 500, 429, and missing key all show Standard summary without error screen', async ({ page }) => {
+  const cases = [
+    { status: 500, body: { error: 'Internal error' } },
+    { status: 429, body: { fallback: true, reason: 'rate_limited' } },
+    { status: 200, body: { fallback: true, reason: 'missing_key' } },
+  ];
+
+  for (const c of cases) {
+    await page.unroute('**/api/daily-summary');
+    await page.route('**/api/daily-summary', async (route) => {
+      await route.fulfill({
+        status: c.status,
+        contentType: 'application/json',
+        body: JSON.stringify(c.body),
+      });
+    });
+
+    await page.goto('/');
+    await page.evaluate(() => localStorage.clear());
+    await page.reload();
+
+    const summaryCard = page.getByRole('region', { name: 'Your day in brief' });
+    await expect(summaryCard.getByText('Standard summary (AI unavailable)')).toBeVisible();
+    await expect(page.getByRole('heading', { name: "We couldn't load your brief" })).toHaveCount(0);
+  }
+});

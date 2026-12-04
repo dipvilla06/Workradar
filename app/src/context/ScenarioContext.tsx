@@ -4,6 +4,7 @@ import { MockDataSource } from '../data/MockDataSource';
 import { FixtureBriefProvider } from '../data/FixtureBriefProvider';
 import { RuleBasedBriefProvider } from '../data/RuleBasedBriefProvider';
 import { formatSnoozeReturnTime } from '../data/demoDate';
+import { clearSummaryCache } from '../data/dailySummary';
 import type { DailyBrief, EvidenceRef, ScenarioId, TeamMember } from '../data/types';
 import {
   assignInTriage,
@@ -348,6 +349,7 @@ export const ScenarioProvider: React.FC<{ children: React.ReactNode }> = ({ chil
   const resetDemo = useCallback(() => {
     setAllTriage({});
     clearTriageStorage();
+    clearSummaryCache();
     setToast({ text: 'Demo triage state reset.' });
   }, []);
 
