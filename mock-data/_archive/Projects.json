@@ -1,0 +1,38 @@
+[
+  {
+    "project_id": "P001",
+    "project_name": "Website Redesign",
+    "owner_id": "U001",
+    "status": "In Progress",
+    "progress_pct": 72,
+    "priority": "High",
+    "due_date": "2026-12-12"
+  },
+  {
+    "project_id": "P002",
+    "project_name": "Mobile Application",
+    "owner_id": "U008",
+    "status": "At Risk",
+    "progress_pct": 54,
+    "priority": "Critical",
+    "due_date": "2026-12-08"
+  },
+  {
+    "project_id": "P003",
+    "project_name": "Payment Integration",
+    "owner_id": "U001",
+    "status": "Blocked",
+    "progress_pct": 38,
+    "priority": "Critical",
+    "due_date": "2026-12-05"
+  },
+  {
+    "project_id": "P004",
+    "project_name": "Analytics Dashboard",
+    "owner_id": "U008",
+    "status": "In Progress",
+    "progress_pct": 81,
+    "priority": "Medium",
+    "due_date": "2026-12-18"
+  }
+]

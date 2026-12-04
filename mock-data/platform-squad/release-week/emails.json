@@ -1,0 +1,214 @@
+[
+  {
+    "id": "eml-001",
+    "from_name": "David Park",
+    "from_email": "david.park@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Re: Northstar SLA & v3 webhook throughput timeline",
+    "timestamp": "2026-12-02T08:00:00Z",
+    "category": "escalation",
+    "body": "Priya — Northstar Enterprise is asking for a launch throughput exception (2,500 req/s burst capacity) on v3 webhooks. Need engineering manager sign-off before 11:00 AM today."
+  },
+  {
+    "id": "eml-002",
+    "from_name": "SecOps Compliance",
+    "from_email": "secops@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Q4 SOC2 Type II evidence archive",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "category": "compliance",
+    "body": "SecOps confirmed 100% of Q4 Platform Squad access logs are archived and ready for final manager sign-off."
+  },
+  {
+    "id": "eml-003",
+    "from_name": "GitHub Notifications",
+    "from_email": "noreply@github.com",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[workradar/platform] Weekly dependency digest",
+    "timestamp": "2026-12-01T01:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-004",
+    "from_name": "CloudSpend Weekly",
+    "from_email": "digest@cloudspend.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Your AWS weekly cost report is ready",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-005",
+    "from_name": "HR Benefits",
+    "from_email": "people@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Reminder: Open enrollment closes {{weekday:+2bd}}",
+    "timestamp": "2026-12-01T09:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-006",
+    "from_name": "Datadog Alerts",
+    "from_email": "alerts@datadog.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[Resolved] Transient CPU spike on dev-sandbox-04",
+    "timestamp": "2026-12-01T12:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-007",
+    "from_name": "Atlassian Jira",
+    "from_email": "jira@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Sprint 48 burndown daily summary",
+    "timestamp": "2026-11-30T07:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-008",
+    "from_name": "TechCrunch Daily",
+    "from_email": "newsletters@techcrunch.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Morning Briefing: Cloud infra trends",
+    "timestamp": "2026-12-01T07:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-009",
+    "from_name": "GitHub Notifications",
+    "from_email": "noreply@github.com",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[workradar/platform] Weekly dependency digest (#7)",
+    "timestamp": "2026-11-30T01:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-010",
+    "from_name": "CloudSpend Weekly",
+    "from_email": "digest@cloudspend.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Your AWS weekly cost report is ready (#8)",
+    "timestamp": "2026-11-29T22:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-011",
+    "from_name": "HR Benefits",
+    "from_email": "people@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Reminder: Open enrollment closes {{weekday:+2bd}} (#9)",
+    "timestamp": "2026-11-30T02:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-012",
+    "from_name": "Datadog Alerts",
+    "from_email": "alerts@datadog.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[Resolved] Transient CPU spike on dev-sandbox-04 (#10)",
+    "timestamp": "2026-12-01T05:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-013",
+    "from_name": "Atlassian Jira",
+    "from_email": "jira@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Sprint 48 burndown daily summary (#11)",
+    "timestamp": "2026-11-30T21:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-014",
+    "from_name": "TechCrunch Daily",
+    "from_email": "newsletters@techcrunch.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Morning Briefing: Cloud infra trends (#12)",
+    "timestamp": "2026-11-30T08:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-015",
+    "from_name": "GitHub Notifications",
+    "from_email": "noreply@github.com",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[workradar/platform] Weekly dependency digest (#13)",
+    "timestamp": "2026-11-30T08:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-016",
+    "from_name": "CloudSpend Weekly",
+    "from_email": "digest@cloudspend.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Your AWS weekly cost report is ready (#14)",
+    "timestamp": "2026-11-30T21:00:00Z",
+    "category": "newsletter",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-017",
+    "from_name": "HR Benefits",
+    "from_email": "people@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Reminder: Open enrollment closes {{weekday:+2bd}} (#15)",
+    "timestamp": "2026-11-30T04:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-018",
+    "from_name": "Datadog Alerts",
+    "from_email": "alerts@datadog.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "[Resolved] Transient CPU spike on dev-sandbox-04 (#16)",
+    "timestamp": "2026-11-30T17:00:00Z",
+    "category": "noise",
+    "body": "Automated digest or informational message requiring no immediate manager action."
+  },
+  {
+    "id": "eml-019",
+    "from_name": "CloudMonitor Pro Sales",
+    "from_email": "offers@cloudmonitor.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "URGENT: Lock in 20% off your CloudMonitor Pro renewal before {{weekday:+2bd}}!",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "category": "vendor_promo",
+    "body": "URGENT reminder: Your annual CloudMonitor Pro seat discount expires this {{weekday:+2bd}}. Click here to upgrade your billing tier today."
+  },
+  {
+    "id": "eml-020",
+    "from_name": "Northstar Enterprise",
+    "from_email": "ops@northstar.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Northstar Q1 Enterprise Roadmap & Sandbox Request",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "category": "customer_planning",
+    "body": "Hi Priya, thank you for the smooth onboarding prep. For Q1 2027 planning, we would like to schedule a sandbox walkthrough in mid-January—no rush this week, just wanted this on your radar."
+  },
+  {
+    "id": "eml-021",
+    "from_name": "CloudSec Team",
+    "from_email": "cloudsec@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Re: Staging VPC peering approval — @Priya can you confirm?",
+    "timestamp": "2026-12-02T02:00:00Z",
+    "category": "unanswered_question",
+    "thread_id": "thr-vpc-peering",
+    "replied": false,
+    "body": "Hi Priya, we need your manager sign-off on the staging VPC peering CIDR block for SEC-209 before we can provision the role. Can you confirm by noon?"
+  }
+]

@@ -1,0 +1,86 @@
+[
+  {
+    "user_id": "U001",
+    "name": "Sarah Johnson",
+    "role": "Project Manager",
+    "team": "Management",
+    "email": "sarah.johnson@techflow.demo"
+  },
+  {
+    "user_id": "U002",
+    "name": "Michael Chen",
+    "role": "Senior Developer",
+    "team": "Engineering",
+    "email": "michael.chen@techflow.demo"
+  },
+  {
+    "user_id": "U003",
+    "name": "David Wilson",
+    "role": "Backend Developer",
+    "team": "Engineering",
+    "email": "david.wilson@techflow.demo"
+  },
+  {
+    "user_id": "U004",
+    "name": "Emily Davis",
+    "role": "UI/UX Designer",
+    "team": "Design",
+    "email": "emily.davis@techflow.demo"
+  },
+  {
+    "user_id": "U005",
+    "name": "James Miller",
+    "role": "QA Engineer",
+    "team": "Quality",
+    "email": "james.miller@techflow.demo"
+  },
+  {
+    "user_id": "U006",
+    "name": "Olivia Brown",
+    "role": "Frontend Developer",
+    "team": "Engineering",
+    "email": "olivia.brown@techflow.demo"
+  },
+  {
+    "user_id": "U007",
+    "name": "Noah Garcia",
+    "role": "DevOps Engineer",
+    "team": "Engineering",
+    "email": "noah.garcia@techflow.demo"
+  },
+  {
+    "user_id": "U008",
+    "name": "Ava Martinez",
+    "role": "Product Manager",
+    "team": "Product",
+    "email": "ava.martinez@techflow.demo"
+  },
+  {
+    "user_id": "U009",
+    "name": "Ethan Taylor",
+    "role": "Backend Developer",
+    "team": "Engineering",
+    "email": "ethan.taylor@techflow.demo"
+  },
+  {
+    "user_id": "U010",
+    "name": "Sophia Anderson",
+    "role": "Frontend Developer",
+    "team": "Engineering",
+    "email": "sophia.anderson@techflow.demo"
+  },
+  {
+    "user_id": "U011",
+    "name": "Lucas Thomas",
+    "role": "QA Engineer",
+    "team": "Quality",
+    "email": "lucas.thomas@techflow.demo"
+  },
+  {
+    "user_id": "U012",
+    "name": "Mia Robinson",
+    "role": "Business Analyst",
+    "team": "Product",
+    "email": "mia.robinson@techflow.demo"
+  }
+]

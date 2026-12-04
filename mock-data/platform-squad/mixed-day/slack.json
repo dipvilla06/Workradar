@@ -1,0 +1,2137 @@
+[
+  {
+    "id": "mix-slk-0034",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T08:05:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0073",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T08:06:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0023",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T08:10:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0071",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T08:50:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0035",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T08:51:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0077",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T08:59:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0047",
+    "channel": "#eng-platform",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T09:06:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0009",
+    "channel": "#eng-platform",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T09:36:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0052",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T10:45:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0067",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T10:46:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0112",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T10:46:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0085",
+    "channel": "#proj-sso",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T11:16:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0010",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T11:26:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0033",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T11:30:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0106",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T11:38:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0064",
+    "channel": "#eng-general",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T11:42:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0154",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:15:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0060",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T12:17:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0014",
+    "channel": "#release-prep",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T12:47:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0066",
+    "channel": "#eng-general",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T13:34:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0104",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T13:37:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0160",
+    "channel": "#proj-sso",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T13:42:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0161",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T13:44:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0015",
+    "channel": "#proj-sso",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T13:49:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0065",
+    "channel": "#proj-sso",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T13:50:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0049",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T14:46:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0090",
+    "channel": "#release-prep",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T15:04:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0115",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T15:33:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0158",
+    "channel": "#eng-platform",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T15:59:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0096",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T16:00:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0075",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T16:11:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0061",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T16:18:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0012",
+    "channel": "#release-prep",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T16:23:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0059",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T16:50:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0113",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T16:50:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0145",
+    "channel": "#proj-sso",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T16:55:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0076",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T17:11:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0021",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T17:31:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0098",
+    "channel": "#proj-sso",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T18:02:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0124",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T18:35:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0088",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T19:06:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0095",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T19:17:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0081",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T19:42:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0137",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T19:54:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0138",
+    "channel": "#release-prep",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T19:59:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0086",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T20:15:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0080",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T20:20:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0126",
+    "channel": "#eng-platform",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T20:42:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0107",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T21:55:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0155",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T22:25:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0135",
+    "channel": "#proj-sso",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T22:34:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0162",
+    "channel": "#eng-platform",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T22:42:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0152",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T23:02:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0134",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T23:15:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0042",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T23:42:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0055",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T23:42:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0117",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T00:19:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0127",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T00:33:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0147",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T00:47:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0011",
+    "channel": "#eng-platform",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T00:48:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0157",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T00:48:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0103",
+    "channel": "#proj-sso",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T00:50:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0026",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T01:17:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0074",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T02:25:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0092",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T02:27:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0072",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T03:01:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0053",
+    "channel": "#release-prep",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T03:12:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0120",
+    "channel": "#proj-sso",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T03:14:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0048",
+    "channel": "#release-prep",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T03:46:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0101",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T03:57:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0027",
+    "channel": "#release-prep",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T04:20:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0019",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T04:47:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0141",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T04:51:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0054",
+    "channel": "#eng-platform",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T05:02:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0045",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T05:08:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0097",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T05:44:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0102",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T05:46:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0032",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T06:08:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0044",
+    "channel": "#proj-sso",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T06:39:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0111",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T07:50:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0164",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T07:51:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0013",
+    "channel": "#proj-sso",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T08:08:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0041",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T08:49:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0163",
+    "channel": "#proj-sso",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T08:53:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0068",
+    "channel": "#release-prep",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T09:18:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0128",
+    "channel": "#eng-platform",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:50:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0063",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:00:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0093",
+    "channel": "#eng-platform",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T10:10:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0094",
+    "channel": "#release-prep",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T10:19:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0144",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:33:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0029",
+    "channel": "#eng-platform",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T10:52:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0129",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T11:06:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0130",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T11:09:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0056",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T11:10:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0039",
+    "channel": "#proj-sso",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T11:11:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0051",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T11:47:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0028",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T12:21:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0050",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T12:54:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0078",
+    "channel": "#eng-platform",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T12:56:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0133",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T13:13:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0058",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T13:34:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0037",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T13:49:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0131",
+    "channel": "#eng-platform",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T14:21:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0123",
+    "channel": "#release-prep",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T15:40:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0156",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:40:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0087",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T15:47:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0140",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T15:49:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0136",
+    "channel": "#eng-platform",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T16:19:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0153",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T16:45:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0150",
+    "channel": "#release-prep",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T16:49:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0008",
+    "channel": "#proj-sso",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T16:52:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0040",
+    "channel": "#release-prep",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T17:06:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0100",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T17:25:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0031",
+    "channel": "#eng-platform",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T18:32:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0030",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T19:03:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0105",
+    "channel": "#eng-platform",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T19:11:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0007",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T19:22:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0062",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T19:36:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0089",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T20:08:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0116",
+    "channel": "#proj-sso",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T20:13:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0139",
+    "channel": "#proj-sso",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T20:20:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0024",
+    "channel": "#release-prep",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T20:28:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0083",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T20:44:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0149",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T20:52:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0122",
+    "channel": "#proj-sso",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T21:11:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0151",
+    "channel": "#eng-general",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T21:19:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0146",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T21:46:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0125",
+    "channel": "#eng-platform",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T21:52:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0091",
+    "channel": "#release-prep",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:56:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0038",
+    "channel": "#proj-sso",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T22:01:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0132",
+    "channel": "#proj-sso",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T22:16:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0057",
+    "channel": "#release-prep",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T23:01:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0084",
+    "channel": "#release-prep",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T23:04:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0022",
+    "channel": "#eng-platform",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T23:47:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0109",
+    "channel": "#proj-sso",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T23:51:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0001",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T00:00:00Z",
+    "text": "Blocked on Partner Ops to rotate the billing sandbox webhook secret for PLAT-912. Can't proceed until the new key is provisioned.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker"
+    ]
+  },
+  {
+    "id": "mix-slk-0108",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T00:14:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0069",
+    "channel": "#release-prep",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T00:28:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0036",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T00:54:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0082",
+    "channel": "#proj-sso",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T01:05:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0119",
+    "channel": "#release-prep",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T01:10:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0148",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T01:33:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0121",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T02:04:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0016",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-02T02:15:00Z",
+    "text": "Staging deploy #2011 finished in 2m 45s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0017",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T02:30:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0020",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T02:31:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0046",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T02:49:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0005",
+    "channel": "DM:Priya",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T03:00:00Z",
+    "text": "Hi Priya, should we include the SSO dry-run report in today's 4pm stakeholder sync?",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm",
+      "unanswered-question"
+    ]
+  },
+  {
+    "id": "mix-slk-0143",
+    "channel": "#release-prep",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T03:50:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0003",
+    "channel": "#release-prep",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "text": "Reminder: SSO token mapper PR #520 has been open 3 days with 0 reviews and is needed for {{weekday:+1bd}}'s release.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "attention"
+    ]
+  },
+  {
+    "id": "mix-slk-0114",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T04:03:00Z",
+    "text": "Updated the Figma link in Notion.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0079",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T04:34:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0043",
+    "channel": "#eng-platform",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T04:39:00Z",
+    "text": "Leftover bagels in the 4th floor kitchen!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0159",
+    "channel": "#eng-platform",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T04:40:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0004",
+    "channel": "#proj-sso",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "SSO SAML metadata validation (PLAT-910) is due today; final integration check running in staging.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "top-work"
+    ]
+  },
+  {
+    "id": "mix-slk-0110",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T05:12:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0142",
+    "channel": "#eng-platform",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T05:28:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "mix-slk-0018",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:43:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0025",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T05:53:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0099",
+    "channel": "#eng-platform",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:57:00Z",
+    "text": "Anyone up for badminton after work today?",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0006",
+    "channel": "DM:Priya",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "text": "Frontend SSO settings page is merged and looking clean.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "mix-slk-0002",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Staging log-archiver cron paused for a 10-minute maintenance window; will auto-resume at 09:30 UTC.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "maintenance",
+      "not-a-blocker"
+    ]
+  },
+  {
+    "id": "mix-slk-0070",
+    "channel": "#ask-partner-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T07:27:00Z",
+    "text": "PLAT-915 moved to In Progress.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "mix-slk-0118",
+    "channel": "#ask-partner-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T07:46:00Z",
+    "text": "Nice, grabbing one now.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  }
+]

@@ -1,0 +1,2021 @@
+[
+  {
+    "id": "qt-slk-0137",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T08:53:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0110",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T08:55:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0068",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T09:11:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0086",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T09:33:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0028",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T10:18:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0018",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T10:26:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0135",
+    "channel": "#eng-general",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T11:10:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0067",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T11:17:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0112",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T11:20:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0052",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T11:27:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0071",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:07:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0046",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T12:15:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0055",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:17:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0128",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:41:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0121",
+    "channel": "#proj-checkout",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T13:09:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0026",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T13:17:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0044",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T13:21:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0011",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T13:39:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0126",
+    "channel": "#release-214",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T13:45:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0069",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T13:46:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0015",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T13:57:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0058",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T14:00:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0073",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T14:01:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0040",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T14:10:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0025",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T14:18:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0022",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T14:27:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0057",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T14:49:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0049",
+    "channel": "#proj-checkout",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T15:06:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0072",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T15:07:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0036",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T15:09:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0060",
+    "channel": "#eng-general",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T15:32:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0138",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T15:49:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0119",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T16:32:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0141",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T16:33:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0024",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T16:36:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0116",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T16:46:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0033",
+    "channel": "#release-214",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T17:15:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0034",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T17:18:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0077",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T17:29:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0108",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T17:45:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0090",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T17:49:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0042",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T18:54:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0045",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T19:36:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0056",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T20:04:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0125",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T20:27:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0098",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T20:46:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0076",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T20:52:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0111",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T20:56:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0020",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T21:01:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0039",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T21:12:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0031",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T22:06:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0047",
+    "channel": "#release-214",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T22:12:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0109",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T22:45:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0136",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T22:50:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0105",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T22:52:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0088",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T23:35:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0082",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T23:36:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0134",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T23:51:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0147",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-11-30T23:56:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0139",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T00:14:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0048",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T00:39:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0096",
+    "channel": "#release-214",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T01:07:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0100",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T01:20:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0152",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T01:38:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0035",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T02:02:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0124",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T02:33:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0150",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T03:09:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0107",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T03:17:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0064",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T03:31:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0091",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T03:35:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0061",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T04:13:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0131",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T04:33:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0127",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:03:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0023",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:09:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0063",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T05:16:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0043",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T05:18:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0145",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:28:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0087",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:57:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0078",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T06:15:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0017",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T06:24:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0104",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T07:24:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0053",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T08:01:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0038",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T08:19:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0029",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T08:28:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0089",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T08:38:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0084",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T08:49:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0113",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T09:16:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0074",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T09:26:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0075",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:47:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0123",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:47:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0080",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:16:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0050",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T10:17:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0097",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:45:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0066",
+    "channel": "#proj-checkout",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T11:11:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0093",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T11:16:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0094",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T11:22:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0062",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T11:57:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0010",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T12:41:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0012",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T12:42:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0151",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T12:53:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0148",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T12:54:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0030",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T13:34:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0117",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T13:48:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0154",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T14:24:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0101",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T14:33:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0059",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T14:38:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0142",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T14:44:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0143",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T14:45:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0083",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:55:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0051",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T16:54:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0140",
+    "channel": "#eng-general",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T17:25:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0095",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-01T17:26:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0153",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T17:38:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0021",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T18:17:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0013",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T18:29:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0144",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T18:48:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0019",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T18:55:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0099",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T19:31:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0133",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T19:46:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0079",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T19:49:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0132",
+    "channel": "#eng-general",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T21:02:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0120",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T21:11:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0106",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T21:16:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0041",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T21:58:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0054",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T22:09:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0149",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T22:44:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0115",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T22:50:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0114",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T23:09:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0070",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T23:19:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0129",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T23:23:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0081",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T00:35:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0103",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T01:02:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0155",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T02:00:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0032",
+    "channel": "#eng-general",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T02:06:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0102",
+    "channel": "#eng-general",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T02:19:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0014",
+    "channel": "#release-214",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T03:05:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0016",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T03:32:00Z",
+    "text": "Sprint 48 burndown chart updated.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0085",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T03:33:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0146",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T03:49:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0003",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "text": "Polishing minor CSS spacing on checkout receipt modal (PLAT-901).",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "on-track"
+    ]
+  },
+  {
+    "id": "qt-slk-0118",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T04:12:00Z",
+    "text": "Everything green on dashboards.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0002",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "Routine Terraform state backup and log retention cleanup scheduled for tonight.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "on-track"
+    ]
+  },
+  {
+    "id": "qt-slk-0009",
+    "channel": "DM:Priya",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "All checkout tickets on track, no blockers today.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "qt-slk-0092",
+    "channel": "#infra-ops",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T05:08:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0065",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T05:15:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0027",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T05:47:00Z",
+    "text": "Dependabot PR auto-merged after passing CI.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0122",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T05:54:00Z",
+    "text": "Updated data dictionary docs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0001",
+    "channel": "#release-214",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "text": "Post-release smoke tests all green for v2.14. Wrapping up regression notes.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "on-track"
+    ]
+  },
+  {
+    "id": "qt-slk-0130",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T06:21:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0037",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T06:37:00Z",
+    "text": "Taking a quick coffee break.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0004",
+    "channel": "#infra-ops",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "[RESOLVED] ALERT: High p95 latency on eu-west-2 API gateway — auto-recovered in 18 seconds. No action needed.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "decoy",
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0008",
+    "channel": "DM:Priya",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Quiet day on payments! Taking time to pay down some unit test debt.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "qt-slk-0005",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T07:30:00Z",
+    "text": "Hot take: splitting checkout into 4 micro-repos is a huge mistake, we should stay in the monorepo!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "decoy",
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0006",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T07:35:00Z",
+    "text": "Strongly disagree! Monorepo CI is already slow and micro-repos keep ownership crystal clear.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "decoy",
+      "noise"
+    ]
+  },
+  {
+    "id": "qt-slk-0007",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T07:40:00Z",
+    "text": "Haha, let's save the architecture debate for {{weekday:+2bd}}'s lunch-and-learn.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "decoy",
+      "noise"
+    ]
+  }
+]

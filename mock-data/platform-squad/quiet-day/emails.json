@@ -1,0 +1,162 @@
+[
+  {
+    "id": "qt-eml-001",
+    "from_name": "HR & Compliance",
+    "from_email": "compliance@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "URGENT: Annual Security Awareness Training due {{date:+12bd}}",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "category": "decoy_noise",
+    "body": "URGENT reminder: Please complete your 20-minute Annual Security Awareness Training module before {{date:+12bd}}."
+  },
+  {
+    "id": "qt-eml-002",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #1",
+    "timestamp": "2026-11-30T06:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-003",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #2",
+    "timestamp": "2026-12-01T13:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-004",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #3",
+    "timestamp": "2026-12-01T05:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-005",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #4",
+    "timestamp": "2026-12-01T01:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-006",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #5",
+    "timestamp": "2026-12-02T03:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-007",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #6",
+    "timestamp": "2026-12-01T21:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-008",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #7",
+    "timestamp": "2026-12-01T20:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-009",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #8",
+    "timestamp": "2026-11-29T12:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-010",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #9",
+    "timestamp": "2026-11-29T09:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-011",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #10",
+    "timestamp": "2026-11-29T13:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-012",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #11",
+    "timestamp": "2026-11-29T16:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-013",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #12",
+    "timestamp": "2026-11-29T09:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-014",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #13",
+    "timestamp": "2026-11-29T14:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-015",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #14",
+    "timestamp": "2026-11-30T16:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "qt-eml-016",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Engineering newsletter #15",
+    "timestamp": "2026-12-01T05:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  }
+]

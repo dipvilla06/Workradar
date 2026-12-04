@@ -1,0 +1,2193 @@
+[
+  {
+    "id": "m2-slk-0165",
+    "channel": "#ask-infra",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T08:20:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0139",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T08:40:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0058",
+    "channel": "#ask-infra",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T09:52:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0123",
+    "channel": "#release-train",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T09:53:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0154",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T10:13:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0020",
+    "channel": "#eng-general",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T10:24:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0021",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T10:37:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0074",
+    "channel": "#proj-webhooks",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T10:56:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0060",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T11:28:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0041",
+    "channel": "#proj-webhooks",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T11:29:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0036",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T11:30:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0119",
+    "channel": "#eng-gateway",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T11:39:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0109",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T12:25:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0033",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T12:30:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0014",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T12:40:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0043",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T13:02:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0081",
+    "channel": "#proj-webhooks",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T13:06:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0162",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T13:10:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0055",
+    "channel": "#release-train",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T13:12:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0131",
+    "channel": "#release-train",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T13:15:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0092",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T13:49:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0158",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T14:18:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0126",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T14:41:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0111",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T15:19:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0146",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T15:31:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0008",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T16:25:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0113",
+    "channel": "#ask-infra",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T17:47:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0121",
+    "channel": "#ask-infra",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T18:03:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0057",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T18:24:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0062",
+    "channel": "#proj-webhooks",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T18:41:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0127",
+    "channel": "#eng-gateway",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T18:52:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0136",
+    "channel": "#proj-webhooks",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T18:55:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0094",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T19:10:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0009",
+    "channel": "#ask-infra",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T19:25:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0096",
+    "channel": "#eng-general",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T20:12:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0018",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T20:26:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0023",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T20:29:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0132",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T20:35:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0052",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T21:01:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0153",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T21:14:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0155",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T21:47:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0080",
+    "channel": "#release-train",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T22:03:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0027",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T22:09:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0088",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T22:10:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0125",
+    "channel": "#eng-gateway",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T22:38:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0024",
+    "channel": "#eng-gateway",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T23:09:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0006",
+    "channel": "#eng-gateway",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T23:28:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0103",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T23:40:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0046",
+    "channel": "#eng-general",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T23:44:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0042",
+    "channel": "#ask-infra",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T00:09:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0085",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T00:11:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0010",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T00:12:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0147",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T01:03:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0078",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T01:15:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0059",
+    "channel": "#release-train",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T01:23:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0087",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T01:32:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0031",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T01:51:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0039",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T02:09:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0073",
+    "channel": "#release-train",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T02:22:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0070",
+    "channel": "#eng-gateway",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T02:24:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0086",
+    "channel": "#ask-infra",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T02:49:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0019",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T02:51:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0118",
+    "channel": "#eng-general",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T04:04:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0047",
+    "channel": "#ask-infra",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T04:07:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0114",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T04:17:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0100",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T04:50:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0022",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T04:55:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0106",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:05:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0151",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T05:10:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0061",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T05:18:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0129",
+    "channel": "#proj-webhooks",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T05:18:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0026",
+    "channel": "#release-train",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T05:24:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0050",
+    "channel": "#proj-webhooks",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T05:51:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0149",
+    "channel": "#proj-webhooks",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T05:51:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0025",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T06:02:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0143",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T06:15:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0065",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T07:04:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0063",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T07:09:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0016",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T07:13:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0157",
+    "channel": "#eng-gateway",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T07:26:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0128",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T07:36:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0160",
+    "channel": "#proj-webhooks",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T07:39:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0040",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T08:02:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0115",
+    "channel": "#eng-gateway",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T08:05:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0049",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T08:54:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0150",
+    "channel": "#ask-infra",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:08:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0066",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:19:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0110",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T09:40:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0084",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T09:49:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0164",
+    "channel": "#release-train",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T09:52:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0117",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T09:57:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0091",
+    "channel": "#ask-infra",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T10:34:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0122",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T10:48:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0069",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T11:02:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0068",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T11:17:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0156",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T12:24:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0035",
+    "channel": "#ask-infra",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T12:25:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0148",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T12:48:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0161",
+    "channel": "#release-train",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T12:58:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0044",
+    "channel": "#eng-gateway",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T13:40:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0163",
+    "channel": "#proj-webhooks",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T13:42:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0098",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T14:18:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0134",
+    "channel": "#eng-gateway",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T14:26:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0082",
+    "channel": "#proj-webhooks",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T14:33:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0034",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T15:25:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0116",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T15:36:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0015",
+    "channel": "#proj-webhooks",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T15:38:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0138",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T15:39:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0135",
+    "channel": "#ask-infra",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T15:40:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0105",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:44:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0011",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T17:00:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0028",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T17:11:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0144",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T17:25:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0097",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T18:24:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0072",
+    "channel": "#release-train",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T18:33:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0001",
+    "channel": "#ask-infra",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T19:00:00Z",
+    "text": "Blocked on Redis cluster TLS certificate rotation from Infra Ops before gateway rate-limiter tests can pass.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker"
+    ]
+  },
+  {
+    "id": "m2-slk-0064",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T19:36:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0145",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T19:37:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0037",
+    "channel": "#ask-infra",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T19:42:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0053",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T19:45:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0102",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T20:19:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0152",
+    "channel": "#eng-gateway",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T20:55:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0093",
+    "channel": "#eng-gateway",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T21:38:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0071",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:51:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0142",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T22:01:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0133",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T22:46:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0056",
+    "channel": "#eng-general",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T23:00:00Z",
+    "text": "Staging deploy #2088 succeeded in 2m 10s.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0079",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T23:19:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0130",
+    "channel": "#proj-webhooks",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T23:49:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0032",
+    "channel": "#ask-infra",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T00:20:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0095",
+    "channel": "#release-train",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T00:21:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0120",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T00:41:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0012",
+    "channel": "#release-train",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T00:42:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0124",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T00:53:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0002",
+    "channel": "#proj-webhooks",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T01:00:00Z",
+    "text": "Waiting on Legal data-residency sign-off for EU webhook archive table before migration PR #605 can ship.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker"
+    ]
+  },
+  {
+    "id": "m2-slk-0007",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T01:04:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0089",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T01:06:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0099",
+    "channel": "#release-train",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T01:10:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0030",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T01:15:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0045",
+    "channel": "#ask-infra",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T01:32:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0159",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T01:55:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-9001",
+    "channel": "#proj-webhooks",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T02:00:00Z",
+    "text": "Stuck until Security approves the new CSP header policy for the webhook settings page.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "unseen-wording"
+    ]
+  },
+  {
+    "id": "m2-slk-0083",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T02:36:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0051",
+    "channel": "#ask-infra",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T03:00:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0017",
+    "channel": "#release-train",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T03:14:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0048",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T03:19:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0104",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T03:42:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0101",
+    "channel": "#eng-gateway",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T04:12:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0029",
+    "channel": "#proj-webhooks",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T04:15:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0077",
+    "channel": "#release-train",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T04:32:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0141",
+    "channel": "#proj-webhooks",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T04:46:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0004",
+    "channel": "DM:Priya",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "Hi Priya, should we hold the 3:00 PM release train until Globex Corp's webhook sign-off comes through?",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm",
+      "unanswered-question"
+    ]
+  },
+  {
+    "id": "m2-slk-0112",
+    "channel": "#eng-general",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T05:01:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0054",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T05:12:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0076",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T05:19:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0137",
+    "channel": "#proj-webhooks",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T05:19:00Z",
+    "text": "Fresh croissants in the kitchen if anyone wants one.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0075",
+    "channel": "#release-train",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T05:48:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0038",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T05:51:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0005",
+    "channel": "DM:Priya",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "text": "Webhook settings UI tests all passed locally.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "m2-slk-9002",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "text": "I've blocked off 2 to 4 PM on my calendar for deep focus time today.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise",
+      "non-blocker-wording"
+    ]
+  },
+  {
+    "id": "m2-slk-0108",
+    "channel": "#eng-gateway",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T06:41:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0067",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T06:59:00Z",
+    "text": "👍",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0003",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Staging analytics ingestion pipeline paused for scheduled schema snapshot; auto-resumes at 10:00 UTC.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "maintenance",
+      "not-a-blocker"
+    ]
+  },
+  {
+    "id": "m2-slk-9003",
+    "channel": "#eng-gateway",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Unblocked now, thanks! Infra bumped the staging memory limit so tests are green.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter",
+      "resolved-blocker-wording"
+    ]
+  },
+  {
+    "id": "m2-slk-0013",
+    "channel": "#eng-gateway",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T07:08:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0140",
+    "channel": "#eng-gateway",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T07:20:00Z",
+    "text": "Awesome, thanks!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "m2-slk-0090",
+    "channel": "#proj-webhooks",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T07:55:00Z",
+    "text": "PLAT-965 moved to Done.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "m2-slk-0107",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T07:57:00Z",
+    "text": "Ping-pong doubles bracket starts at 5pm in the lounge!",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  }
+]

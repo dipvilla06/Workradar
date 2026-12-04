@@ -1,0 +1,520 @@
+{
+  "scenario": "incident-day",
+  "as_of": "2026-12-02T09:00:00Z",
+  "top_work": [
+    {
+      "id": "inc-tw-1",
+      "rank": 1,
+      "title": "SEV-1: EU Payments API 502/504 Incident",
+      "summary": "18% error rate for EU-West customers after v2.14.1 deploy.",
+      "source_label": "Jira • INC-401",
+      "person": "Noah Kim",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "INC-401"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0001"
+        }
+      ]
+    },
+    {
+      "id": "inc-tw-2",
+      "rank": 2,
+      "title": "Emergency Rollback PR #501",
+      "summary": "Reverts v2.14.1 dual-write timeout; awaiting emergency merge.",
+      "source_label": "GitHub • PR #501",
+      "person": "Maya Chen",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "501"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0003"
+        }
+      ]
+    },
+    {
+      "id": "inc-tw-3",
+      "rank": 3,
+      "title": "Northstar Enterprise 502 Escalation",
+      "summary": "Customer reporting zero EU checkout conversion; requesting ETA.",
+      "source_label": "Email • ESCALATION",
+      "person": "Priya Nair",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-001"
+        }
+      ]
+    },
+    {
+      "id": "inc-tw-4",
+      "rank": 4,
+      "title": "VP Executive Status Update (10:00 AM)",
+      "summary": "David Park requested 3-bullet customer-safe update before 10:00 AM.",
+      "source_label": "Email • Re: INC-401",
+      "person": "Priya Nair",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-002"
+        }
+      ]
+    },
+    {
+      "id": "inc-tw-5",
+      "rank": 5,
+      "title": "AWS IAM Role Grant SEC-209",
+      "summary": "Unrelated KMS encryption blocker stalled 20h.",
+      "source_label": "Jira • SEC-209",
+      "person": "Devon Brooks",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0007"
+        }
+      ]
+    }
+  ],
+  "needs_attention": [
+    {
+      "id": "inc-att-1",
+      "title": "SEV-1 Production Outage (INC-401)",
+      "summary": "Payments API v3 returning 18% 502/504 errors in EU-West.",
+      "source_label": "Jira • INC-401",
+      "person": "Noah Kim",
+      "age": "2h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "INC-401"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0001"
+        }
+      ]
+    },
+    {
+      "id": "inc-att-2",
+      "title": "Emergency Rollback PR #501 approval bypass",
+      "summary": "Maya asked in DM whether to bypass 2-approver rule once CI finishes.",
+      "source_label": "GitHub • PR #501",
+      "person": "Maya Chen",
+      "age": "30m",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "501"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0010"
+        }
+      ]
+    },
+    {
+      "id": "inc-att-3",
+      "title": "Northstar Enterprise escalation email",
+      "summary": "Live EU checkout traffic impacted; customer awaiting ETA.",
+      "source_label": "Email • ESCALATION",
+      "person": "Priya Nair",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-001"
+        }
+      ]
+    },
+    {
+      "id": "inc-att-4",
+      "title": "Executive status update due 10:00 AM",
+      "summary": "VP of Engineering requested 3-bullet summary on INC-401.",
+      "source_label": "Email • Re: INC-401",
+      "person": "Priya Nair",
+      "age": "45m",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-002"
+        }
+      ]
+    },
+    {
+      "id": "inc-att-5",
+      "title": "EU checkout banner hotfix decision",
+      "summary": "Hannah waiting 4h for EM/product decision on PR #503.",
+      "source_label": "Slack • #proj-checkout-v3",
+      "person": "Hannah Lin",
+      "age": "4h",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0009"
+        },
+        {
+          "type": "github",
+          "id": "503"
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "id": "inc-blk-1",
+      "person": "Maya Chen",
+      "role": "Senior Backend",
+      "duration": "2h",
+      "blocker": "Blocked on CI load-test runner & emergency approval for rollback PR #501.",
+      "source_labels": [
+        "PR #501",
+        "#inc-prod-payments"
+      ],
+      "evidence": [
+        {
+          "type": "github",
+          "id": "501"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0003"
+        }
+      ]
+    },
+    {
+      "id": "inc-blk-2",
+      "person": "Rahul Sharma",
+      "role": "Checkout",
+      "duration": "1.5h",
+      "blocker": "Checkout 3DS redirects (PAY-318) blocked until rollback PR #501 lands.",
+      "source_labels": [
+        "PAY-318",
+        "#inc-prod-payments"
+      ],
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PAY-318"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0004"
+        }
+      ]
+    },
+    {
+      "id": "inc-blk-3",
+      "person": "Marcus Vance",
+      "role": "Billing",
+      "duration": "1h",
+      "blocker": "Billing reconciliation job paused to prevent duplicate charges during INC-401.",
+      "source_labels": [
+        "#inc-prod-payments"
+      ],
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0005"
+        }
+      ]
+    },
+    {
+      "id": "inc-blk-4",
+      "person": "Elena Torres",
+      "role": "QA & Release",
+      "duration": "1h",
+      "blocker": "QA release train v2.14.2 frozen pending prod rollback PR #501.",
+      "source_labels": [
+        "#inc-prod-payments"
+      ],
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0006"
+        }
+      ]
+    },
+    {
+      "id": "inc-blk-5",
+      "person": "Devon Brooks",
+      "role": "Backend",
+      "duration": "20h",
+      "blocker": "Unrelated: waiting on AWS IAM role grant from CloudSec (SEC-209).",
+      "source_labels": [
+        "SEC-209",
+        "#ask-cloudsec"
+      ],
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0007"
+        }
+      ]
+    },
+    {
+      "id": "inc-blk-6",
+      "person": "Samira Haddad",
+      "role": "Data Infra",
+      "duration": "6h",
+      "blocker": "Unrelated: awaiting DBA review on tenant migration PR #495 (084_tenants.sql).",
+      "source_labels": [
+        "PR #495",
+        "#release-214"
+      ],
+      "evidence": [
+        {
+          "type": "github",
+          "id": "495"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0008"
+        }
+      ]
+    }
+  ],
+  "what_happened": [
+    {
+      "id": "inc-wh-1",
+      "theme": "Production Incident (INC-401)",
+      "summary": "EU-West error rate dropped from 18% to 9% after pod scaling; rollback PR #501 is in CI.",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "INC-401"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0011"
+        }
+      ]
+    },
+    {
+      "id": "inc-wh-2",
+      "theme": "Release Freeze",
+      "summary": "All non-incident deploys including PLAT-814 are paused per SEV-1 protocol.",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-814"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0012"
+        }
+      ]
+    }
+  ],
+  "priority_feed": [
+    {
+      "id": "inc-pf-1",
+      "rank": 1,
+      "title": "SEV-1: EU Payments API 502/504 Incident",
+      "status": "Needs attention",
+      "reason": "18% error rate in EU-West after v2.14.1 deploy.",
+      "person": "Noah Kim",
+      "source": "INC-401",
+      "age": "2h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "INC-401"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-2",
+      "rank": 2,
+      "title": "Emergency Rollback PR #501",
+      "status": "Blocked",
+      "reason": "Waiting on CI load-test runner and emergency merge approval.",
+      "person": "Maya Chen",
+      "source": "PR #501",
+      "age": "2h",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "501"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-3",
+      "rank": 3,
+      "title": "Northstar Enterprise 502 Escalation",
+      "status": "Needs attention",
+      "reason": "Customer reporting zero EU checkout conversion.",
+      "person": "Priya Nair",
+      "source": "Email",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-001"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-4",
+      "rank": 4,
+      "title": "VP Executive Status Update",
+      "status": "Needs attention",
+      "reason": "David Park requested 3-bullet summary before 10:00 AM.",
+      "person": "Priya Nair",
+      "source": "Email",
+      "age": "45m",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "inc-eml-002"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-5",
+      "rank": 5,
+      "title": "EU checkout banner hotfix (PR #503)",
+      "status": "Needs attention",
+      "reason": "Hannah waiting 4h for EM/product decision.",
+      "person": "Hannah Lin",
+      "source": "PR #503",
+      "age": "4h",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "503"
+        },
+        {
+          "type": "slack",
+          "id": "inc-slk-0009"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-6",
+      "rank": 6,
+      "title": "Checkout 3DS redirects blocked (PAY-318)",
+      "status": "Blocked",
+      "reason": "Blocked by EU-West 502s until PR #501 lands.",
+      "person": "Rahul Sharma",
+      "source": "PAY-318",
+      "age": "1.5h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PAY-318"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-7",
+      "rank": 7,
+      "title": "Billing reconciliation job paused",
+      "status": "Blocked",
+      "reason": "Paused to prevent duplicate charges during INC-401.",
+      "person": "Marcus Vance",
+      "source": "#inc-prod-payments",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0005"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-8",
+      "rank": 8,
+      "title": "QA release train v2.14.2 frozen",
+      "status": "Blocked",
+      "reason": "Regression suite blocked on prod rollback PR #501.",
+      "person": "Elena Torres",
+      "source": "#inc-prod-payments",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0006"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-9",
+      "rank": 9,
+      "title": "AWS IAM role grant for KMS (SEC-209)",
+      "status": "Blocked",
+      "reason": "Unrelated blocker stalled 20h waiting on CloudSec.",
+      "person": "Devon Brooks",
+      "source": "SEC-209",
+      "age": "20h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-10",
+      "rank": 10,
+      "title": "Tenant migration PR #495 DBA review",
+      "status": "Blocked",
+      "reason": "Unrelated blocker awaiting DBA sign-off for 6h.",
+      "person": "Samira Haddad",
+      "source": "PR #495",
+      "age": "6h",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "495"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-11",
+      "rank": 11,
+      "title": "Auth Token Rotation PLAT-814",
+      "status": "On track",
+      "reason": "Ready in review; paused for SEV-1 deploy freeze.",
+      "person": "Liam Patel",
+      "source": "PLAT-814",
+      "age": "3h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-814"
+        }
+      ]
+    },
+    {
+      "id": "inc-pf-12",
+      "rank": 12,
+      "title": "Pod scaling stabilized EU-West error rate",
+      "status": "On track",
+      "reason": "Error rate reduced from 18% to 9% while rollback builds.",
+      "person": "Noah Kim",
+      "source": "DM:Priya",
+      "age": "20m",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "inc-slk-0011"
+        }
+      ]
+    }
+  ]
+}

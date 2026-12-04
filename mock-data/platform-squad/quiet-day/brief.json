@@ -1,0 +1,152 @@
+{
+  "scenario": "quiet-day",
+  "as_of": "2026-12-02T09:00:00Z",
+  "top_work": [
+    {
+      "id": "q-tw-1",
+      "rank": 1,
+      "title": "Polish checkout receipt modal spacing",
+      "summary": "Low-urgency UI polish on track.",
+      "source_label": "Jira • PLAT-901",
+      "person": "Hannah Lin",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-901"
+        },
+        {
+          "type": "slack",
+          "id": "qt-slk-0003"
+        }
+      ]
+    },
+    {
+      "id": "q-tw-2",
+      "rank": 2,
+      "title": "Add unit tests for billing retry helper",
+      "summary": "Approved PR #510 with CI passing.",
+      "source_label": "GitHub • PR #510",
+      "person": "Maya Chen",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "510"
+        }
+      ]
+    },
+    {
+      "id": "q-tw-3",
+      "rank": 3,
+      "title": "Schedule routine Terraform state backup",
+      "summary": "Low-urgency infra hygiene task.",
+      "source_label": "Jira • PLAT-903",
+      "person": "Noah Kim",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-903"
+        },
+        {
+          "type": "slack",
+          "id": "qt-slk-0002"
+        }
+      ]
+    }
+  ],
+  "needs_attention": [],
+  "blocked": [],
+  "what_happened": [
+    {
+      "id": "q-wh-1",
+      "theme": "Post-Release Stability",
+      "summary": "v2.14 smoke tests all green; team is paying down unit test debt.",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "qt-slk-0001"
+        },
+        {
+          "type": "slack",
+          "id": "qt-slk-0008"
+        }
+      ]
+    },
+    {
+      "id": "q-wh-2",
+      "theme": "Infrastructure Hygiene",
+      "summary": "Routine Terraform state backup and log retention cleanup scheduled for tonight.",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "qt-slk-0002"
+        }
+      ]
+    }
+  ],
+  "priority_feed": [
+    {
+      "id": "q-pf-1",
+      "rank": 1,
+      "title": "Polish checkout receipt modal spacing",
+      "status": "On track",
+      "reason": "Minor UI polish in Sprint 49.",
+      "person": "Hannah Lin",
+      "source": "PLAT-901",
+      "age": "5h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-901"
+        }
+      ]
+    },
+    {
+      "id": "q-pf-2",
+      "rank": 2,
+      "title": "Add unit tests for billing retry helper",
+      "status": "On track",
+      "reason": "Approved and CI passing; ready to merge.",
+      "person": "Maya Chen",
+      "source": "PR #510",
+      "age": "6h",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "510"
+        }
+      ]
+    },
+    {
+      "id": "q-pf-3",
+      "rank": 3,
+      "title": "Schedule routine Terraform state backup",
+      "status": "On track",
+      "reason": "Routine infra maintenance.",
+      "person": "Noah Kim",
+      "source": "PLAT-903",
+      "age": "4h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-903"
+        }
+      ]
+    },
+    {
+      "id": "q-pf-4",
+      "rank": 4,
+      "title": "Archive v2.14 release retro notes",
+      "status": "On track",
+      "reason": "Post-release documentation on track.",
+      "person": "Elena Torres",
+      "source": "PLAT-902",
+      "age": "3h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-902"
+        }
+      ]
+    }
+  ]
+}

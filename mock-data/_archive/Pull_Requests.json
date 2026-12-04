@@ -1,0 +1,74 @@
+[
+  {
+    "pr_id": "PR001",
+    "project_id": "P001",
+    "title": "Responsive navigation implementation",
+    "author_id": "U006",
+    "status": "Merged",
+    "reviewer_id": "U002",
+    "created_date": "2026-11-29"
+  },
+  {
+    "pr_id": "PR002",
+    "project_id": "P002",
+    "title": "Android login crash fix",
+    "author_id": "U009",
+    "status": "Open",
+    "reviewer_id": "U002",
+    "created_date": "2026-11-30"
+  },
+  {
+    "pr_id": "PR003",
+    "project_id": "P002",
+    "title": "Profile screen updates",
+    "author_id": "U002",
+    "status": "Review Required",
+    "reviewer_id": "U006",
+    "created_date": "2026-11-30"
+  },
+  {
+    "pr_id": "PR004",
+    "project_id": "P003",
+    "title": "Payment webhook validation",
+    "author_id": "U003",
+    "status": "Draft",
+    "reviewer_id": "U002",
+    "created_date": "2026-11-28"
+  },
+  {
+    "pr_id": "PR005",
+    "project_id": "P004",
+    "title": "Analytics API endpoint",
+    "author_id": "U003",
+    "status": "Merged",
+    "reviewer_id": "U006",
+    "created_date": "2026-11-27"
+  },
+  {
+    "pr_id": "PR006",
+    "project_id": "P004",
+    "title": "Date range filter",
+    "author_id": "U010",
+    "status": "Open",
+    "reviewer_id": "U002",
+    "created_date": "2026-12-01"
+  },
+  {
+    "pr_id": "PR007",
+    "project_id": "P001",
+    "title": "Homepage component cleanup",
+    "author_id": "U006",
+    "status": "Review Required",
+    "reviewer_id": "U002",
+    "created_date": "2026-11-30"
+  },
+  {
+    "pr_id": "PR008",
+    "project_id": "P003",
+    "title": "Payment retry logic",
+    "author_id": "U002",
+    "status": "Draft",
+    "reviewer_id": "U003",
+    "created_date": "2026-11-29"
+  }
+]

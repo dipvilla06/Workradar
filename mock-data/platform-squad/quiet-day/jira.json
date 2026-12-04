@@ -1,0 +1,602 @@
+[
+  {
+    "key": "PLAT-901",
+    "title": "Polish checkout receipt modal spacing",
+    "status": "In Progress",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-12-01T10:00:00Z",
+    "updated_at": "2026-12-02T04:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Minor UI polish; on track.",
+    "changelog": [
+      {
+        "timestamp": "2026-12-01T10:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-902",
+    "title": "Archive v2.14 release retro notes",
+    "status": "In Progress",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-12-01T11:00:00Z",
+    "updated_at": "2026-12-02T06:00:00Z",
+    "due_date": "2026-12-09",
+    "summary": "Routine post-release documentation.",
+    "changelog": [
+      {
+        "timestamp": "2026-12-01T11:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-903",
+    "title": "Schedule routine Terraform state backup",
+    "status": "In Review",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-12-01T14:00:00Z",
+    "updated_at": "2026-12-02T05:00:00Z",
+    "due_date": "2026-12-11",
+    "summary": "Low-urgency infra hygiene task.",
+    "changelog": [
+      {
+        "timestamp": "2026-12-01T14:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-904",
+    "title": "Backlog grooming / tech debt #4",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T06:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-905",
+    "title": "Backlog grooming / tech debt #5",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T01:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-906",
+    "title": "Backlog grooming / tech debt #6",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T20:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-907",
+    "title": "Backlog grooming / tech debt #7",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T14:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-908",
+    "title": "Backlog grooming / tech debt #8",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-11-30T12:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-909",
+    "title": "Backlog grooming / tech debt #9",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T16:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-910",
+    "title": "Backlog grooming / tech debt #10",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T20:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-911",
+    "title": "Backlog grooming / tech debt #11",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T02:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-912",
+    "title": "Backlog grooming / tech debt #12",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T05:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-913",
+    "title": "Backlog grooming / tech debt #13",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T13:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-914",
+    "title": "Backlog grooming / tech debt #14",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T04:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-915",
+    "title": "Backlog grooming / tech debt #15",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-11-30T10:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-916",
+    "title": "Backlog grooming / tech debt #16",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T15:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-917",
+    "title": "Backlog grooming / tech debt #17",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T15:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-918",
+    "title": "Backlog grooming / tech debt #18",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T20:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-919",
+    "title": "Backlog grooming / tech debt #19",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T01:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-920",
+    "title": "Backlog grooming / tech debt #20",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-02T05:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-921",
+    "title": "Backlog grooming / tech debt #21",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T08:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-922",
+    "title": "Backlog grooming / tech debt #22",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-11-30T11:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-923",
+    "title": "Backlog grooming / tech debt #23",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T14:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-924",
+    "title": "Backlog grooming / tech debt #24",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T13:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-925",
+    "title": "Backlog grooming / tech debt #25",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T12:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-926",
+    "title": "Backlog grooming / tech debt #26",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-11-30T22:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-927",
+    "title": "Backlog grooming / tech debt #27",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-11-30T11:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-928",
+    "title": "Backlog grooming / tech debt #28",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T14:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-929",
+    "title": "Backlog grooming / tech debt #29",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T18:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-930",
+    "title": "Backlog grooming / tech debt #30",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T09:00:00Z",
+    "updated_at": "2026-12-01T04:00:00Z",
+    "due_date": "2026-12-15",
+    "summary": "Low-urgency sprint backlog item.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  }
+]

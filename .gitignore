@@ -1,0 +1,34 @@
+# Dependencies & Build Output
+node_modules/
+dist/
+build/
+*.tsbuildinfo
+
+# Playwright Reports & Test Artifacts
+playwright-report/
+blob-report/
+test-results/
+# Uncomment the line below if you don't want to commit generated screenshots (currently ~2.35 MB):
+# tests/screenshots/
+
+# Environment & Secrets
+.env
+*.env.*
+
+# Logs
+*.log
+npm-debug.log*
+
+# OS Files
+Thumbs.db
+.DS_Store
+desktop.ini
+
+# Editor Folders
+.vscode/
+.idea/
+
+# Original root duplicates (kept locally, excluded from GitHub)
+/stitch_workradar_engineering_dashboard/
+/WorkRadar PRD (1).docx
+/WorkRadar_Mock_Data.xlsx

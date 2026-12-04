@@ -1,0 +1,652 @@
+[
+  {
+    "key": "PLAT-910",
+    "title": "SSO SAML metadata validation for Acme Corp",
+    "status": "In Review",
+    "priority": "Critical",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T10:00:00Z",
+    "updated_at": "2026-12-02T05:00:00Z",
+    "due_date": "2026-12-02",
+    "summary": "Release-critical SSO validation due today.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T10:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-12-02T05:00:00Z",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-912",
+    "title": "Rotate billing sandbox webhook secret",
+    "status": "Blocked",
+    "priority": "High",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-30T11:00:00Z",
+    "updated_at": "2026-12-02T00:00:00Z",
+    "due_date": "2026-12-04",
+    "summary": "Blocked on Partner Ops to provision new billing sandbox webhook secret.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T11:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-12-02T00:00:00Z",
+        "from": "In Progress",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-915",
+    "title": "Update audit log retention policy docs",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-29T09:00:00Z",
+    "updated_at": "2026-12-02T01:00:00Z",
+    "due_date": "2026-12-06",
+    "summary": "Standard sprint documentation update.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-29T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-925",
+    "title": "Duplicate: Rotate billing sandbox webhook secret",
+    "status": "To Do",
+    "priority": "High",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-12-01T15:00:00Z",
+    "updated_at": "2026-12-01T15:00:00Z",
+    "due_date": "2026-12-04",
+    "summary": "Duplicate of PLAT-912.",
+    "changelog": [
+      {
+        "timestamp": "2026-12-01T15:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-930",
+    "title": "Sprint 49 routine task #5",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-931",
+    "title": "Sprint 49 routine task #6",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-932",
+    "title": "Sprint 49 routine task #7",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-02T00:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-933",
+    "title": "Sprint 49 routine task #8",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T22:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-934",
+    "title": "Sprint 49 routine task #9",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-01T17:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-935",
+    "title": "Sprint 49 routine task #10",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-02T01:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-936",
+    "title": "Sprint 49 routine task #11",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T11:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-937",
+    "title": "Sprint 49 routine task #12",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T20:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-938",
+    "title": "Sprint 49 routine task #13",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-01T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-939",
+    "title": "Sprint 49 routine task #14",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-02T00:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-940",
+    "title": "Sprint 49 routine task #15",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-941",
+    "title": "Sprint 49 routine task #16",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T08:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-942",
+    "title": "Sprint 49 routine task #17",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-01T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-943",
+    "title": "Sprint 49 routine task #18",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T20:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-944",
+    "title": "Sprint 49 routine task #19",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T20:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-945",
+    "title": "Sprint 49 routine task #20",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T04:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-946",
+    "title": "Sprint 49 routine task #21",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T21:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-947",
+    "title": "Sprint 49 routine task #22",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-948",
+    "title": "Sprint 49 routine task #23",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T07:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-949",
+    "title": "Sprint 49 routine task #24",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T17:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-950",
+    "title": "Sprint 49 routine task #25",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-12-01T19:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-951",
+    "title": "Sprint 49 routine task #26",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T23:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-952",
+    "title": "Sprint 49 routine task #27",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T10:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-953",
+    "title": "Sprint 49 routine task #28",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T17:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-954",
+    "title": "Sprint 49 routine task #29",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T20:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-955",
+    "title": "Sprint 49 routine task #30",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T19:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-956",
+    "title": "Sprint 49 routine task #31",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-29T09:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-957",
+    "title": "Sprint 49 routine task #32",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 49",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T18:00:00Z",
+    "due_date": "2026-12-10",
+    "summary": "Routine sprint 49 work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  }
+]

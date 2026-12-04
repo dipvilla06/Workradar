@@ -1,0 +1,274 @@
+[
+  {
+    "pr_number": 520,
+    "title": "SSO attribute mapper for enterprise tenants",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "open",
+    "review_state": "unassigned",
+    "approvals": 0,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T09:00:00Z",
+    "age_hours": 72,
+    "age_label": "3 days",
+    "summary": "Needed for {{weekday:+1bd}} release; open 3 days with 0 reviews.",
+    "files_changed": [
+      "services/sso/mapper.py"
+    ]
+  },
+  {
+    "pr_number": 522,
+    "title": "Refactor retry jitter helper for metrics",
+    "author": "Liam Patel",
+    "author_id": "u-liam",
+    "status": "open",
+    "review_state": "awaiting_review",
+    "approvals": 0,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T07:00:00Z",
+    "age_hours": 50,
+    "age_label": "2 days",
+    "summary": "Open 2 days with 0 approvals; no downstream ticket depends on it.",
+    "files_changed": [
+      "services/metrics/jitter.py"
+    ]
+  },
+  {
+    "pr_number": 505,
+    "title": "Chore: test & lint cleanup #505",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T19:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 506,
+    "title": "Chore: test & lint cleanup #506",
+    "author": "Devon Brooks",
+    "author_id": "u-devon",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T22:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 507,
+    "title": "Chore: test & lint cleanup #507",
+    "author": "Hannah Lin",
+    "author_id": "u-hannah",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T23:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 508,
+    "title": "Chore: test & lint cleanup #508",
+    "author": "Samira Haddad",
+    "author_id": "u-samira",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T16:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 509,
+    "title": "Chore: test & lint cleanup #509",
+    "author": "Liam Patel",
+    "author_id": "u-liam",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T00:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 510,
+    "title": "Chore: test & lint cleanup #510",
+    "author": "Noah Kim",
+    "author_id": "u-noah",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T22:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 511,
+    "title": "Chore: test & lint cleanup #511",
+    "author": "Rahul Sharma",
+    "author_id": "u-rahul",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T05:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 512,
+    "title": "Chore: test & lint cleanup #512",
+    "author": "Elena Torres",
+    "author_id": "u-elena",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T16:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 513,
+    "title": "Chore: test & lint cleanup #513",
+    "author": "Marcus Vance",
+    "author_id": "u-marcus",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T23:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 514,
+    "title": "Chore: test & lint cleanup #514",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T11:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 515,
+    "title": "Chore: test & lint cleanup #515",
+    "author": "Devon Brooks",
+    "author_id": "u-devon",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T14:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 516,
+    "title": "Chore: test & lint cleanup #516",
+    "author": "Hannah Lin",
+    "author_id": "u-hannah",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T20:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 517,
+    "title": "Chore: test & lint cleanup #517",
+    "author": "Samira Haddad",
+    "author_id": "u-samira",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T02:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 518,
+    "title": "Chore: test & lint cleanup #518",
+    "author": "Liam Patel",
+    "author_id": "u-liam",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T19:00:00Z",
+    "age_hours": 24,
+    "age_label": "1 day",
+    "summary": "Routine cleanup merged.",
+    "files_changed": [
+      "README.md"
+    ]
+  }
+]

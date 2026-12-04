@@ -1,0 +1,747 @@
+[
+  {
+    "key": "PLAT-814",
+    "title": "Auth Token Rotation for v2.14 release cut",
+    "status": "In Progress",
+    "priority": "Critical",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-26T10:00:00Z",
+    "updated_at": "2026-12-01T21:00:00Z",
+    "due_date": "2026-12-02",
+    "summary": "142 integration specs passing; ready for 14:00 release train after security ack.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-26T10:00:00Z",
+        "from": null,
+        "to": "To Do"
+      },
+      {
+        "timestamp": "2026-11-28T09:30:00Z",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-12-01T21:00:00Z",
+        "from": "In Progress",
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "SEC-209",
+    "title": "AWS IAM role grant for KMS envelope encryption",
+    "status": "Blocked",
+    "priority": "High",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-29T14:00:00Z",
+    "updated_at": "2026-12-01T15:00:00Z",
+    "due_date": "2026-12-03",
+    "summary": "Waiting on AWS IAM role grant from CloudSec to test KMS envelope encryption. Blocks ENG-419.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-29T14:00:00Z",
+        "from": null,
+        "to": "To Do"
+      },
+      {
+        "timestamp": "2026-11-30T11:00:00Z",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-12-01T15:00:00Z",
+        "from": "In Progress",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "ENG-419",
+    "title": "Staging KMS envelope encryption integration tests",
+    "status": "Blocked",
+    "priority": "High",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-29T14:15:00Z",
+    "updated_at": "2026-12-01T15:00:00Z",
+    "due_date": "2026-12-03",
+    "summary": "Blocked by SEC-209 CloudSec IAM role approval.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-29T14:15:00Z",
+        "from": null,
+        "to": "To Do"
+      },
+      {
+        "timestamp": "2026-12-01T15:00:00Z",
+        "from": "To Do",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "PAY-318",
+    "title": "Persist checkout session across 3DS redirect",
+    "status": "Blocked",
+    "priority": "High",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-28T09:00:00Z",
+    "updated_at": "2026-11-30T15:40:00Z",
+    "due_date": "2026-12-04",
+    "summary": "Part of the payments migration milestone; waiting on Auth API v2 token claims (PR #491).",
+    "changelog": [
+      {
+        "timestamp": "2026-11-28T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      },
+      {
+        "timestamp": "2026-11-29T10:00:00Z",
+        "from": "To Do",
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-11-30T15:40:00Z",
+        "from": "In Progress",
+        "to": "Blocked"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-791",
+    "title": "Rate limiter burst config drift in EU-Central",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-30T08:00:00Z",
+    "updated_at": "2026-11-30T09:00:00Z",
+    "due_date": "2026-12-04",
+    "summary": "Terraform plan flagged env mismatch between EU-Central and US-East clusters.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-30T08:00:00Z",
+        "from": null,
+        "to": "To Do"
+      },
+      {
+        "timestamp": "2026-11-30T09:00:00Z",
+        "from": "To Do",
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-802",
+    "title": "Billing idempotency keys prod verification",
+    "status": "Done",
+    "priority": "High",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-25T10:00:00Z",
+    "updated_at": "2026-12-02T04:00:00Z",
+    "due_date": "2026-12-02",
+    "summary": "Billing idempotency keys passed prod verification.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-25T10:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      },
+      {
+        "timestamp": "2026-12-02T04:00:00Z",
+        "from": "In Progress",
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-821",
+    "title": "Platform maintenance task #1",
+    "status": "In Review",
+    "priority": "High",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T04:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-822",
+    "title": "Platform maintenance task #2",
+    "status": "To Do",
+    "priority": "Medium",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T17:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-823",
+    "title": "Platform maintenance task #3",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T00:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-824",
+    "title": "Platform maintenance task #4",
+    "status": "In Review",
+    "priority": "Medium",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T20:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-825",
+    "title": "Duplicate: Rate limiter burst config drift in EU-Central",
+    "status": "To Do",
+    "priority": "High",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T23:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Duplicate of PLAT-791",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-826",
+    "title": "Platform maintenance task #6",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T14:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-827",
+    "title": "Platform maintenance task #7",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T21:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-828",
+    "title": "Platform maintenance task #8",
+    "status": "In Review",
+    "priority": "Low",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T20:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-829",
+    "title": "Platform maintenance task #9",
+    "status": "In Review",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T03:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-830",
+    "title": "Platform maintenance task #10",
+    "status": "In Progress",
+    "priority": "Low",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-02T04:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-831",
+    "title": "Platform maintenance task #11",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T19:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-832",
+    "title": "Platform maintenance task #12",
+    "status": "In Progress",
+    "priority": "Low",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-24T12:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Stale ticket with no updates in 8 days.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-833",
+    "title": "Platform maintenance task #13",
+    "status": "Done",
+    "priority": "High",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T02:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-834",
+    "title": "Platform maintenance task #14",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T06:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-835",
+    "title": "Platform maintenance task #15",
+    "status": "Done",
+    "priority": "Low",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-836",
+    "title": "Platform maintenance task #16",
+    "status": "To Do",
+    "priority": "Medium",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T18:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-837",
+    "title": "Platform maintenance task #17",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T09:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-838",
+    "title": "Platform maintenance task #18",
+    "status": "Done",
+    "priority": "High",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-02T01:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-839",
+    "title": "Platform maintenance task #19",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T16:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-840",
+    "title": "Platform maintenance task #20",
+    "status": "In Progress",
+    "priority": "High",
+    "assignee": "Hannah Lin",
+    "assignee_id": "u-hannah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T20:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-841",
+    "title": "Platform maintenance task #21",
+    "status": "In Review",
+    "priority": "High",
+    "assignee": "Samira Haddad",
+    "assignee_id": "u-samira",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T23:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-842",
+    "title": "Platform maintenance task #22",
+    "status": "Done",
+    "priority": "Medium",
+    "assignee": "Liam Patel",
+    "assignee_id": "u-liam",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T09:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "Done"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-843",
+    "title": "Platform maintenance task #23",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Noah Kim",
+    "assignee_id": "u-noah",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T19:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-844",
+    "title": "Platform maintenance task #24",
+    "status": "In Review",
+    "priority": "High",
+    "assignee": "Rahul Sharma",
+    "assignee_id": "u-rahul",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-12-01T00:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-845",
+    "title": "Platform maintenance task #25",
+    "status": "In Review",
+    "priority": "Medium",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T13:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-846",
+    "title": "Platform maintenance task #26",
+    "status": "In Progress",
+    "priority": "Medium",
+    "assignee": "Marcus Vance",
+    "assignee_id": "u-marcus",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T20:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Progress"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-847",
+    "title": "Platform maintenance task #27",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Maya Chen",
+    "assignee_id": "u-maya",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T19:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-848",
+    "title": "Platform maintenance task #28",
+    "status": "In Review",
+    "priority": "Medium",
+    "assignee": "Devon Brooks",
+    "assignee_id": "u-devon",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-30T13:00:00Z",
+    "due_date": "2026-12-05",
+    "summary": "Routine sprint 48 engineering work.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "In Review"
+      }
+    ]
+  },
+  {
+    "key": "PLAT-780",
+    "title": "Clean up deprecated staging feature flags",
+    "status": "To Do",
+    "priority": "Low",
+    "assignee": "Elena Torres",
+    "assignee_id": "u-elena",
+    "sprint": "Sprint 48",
+    "created_at": "2026-11-24T09:00:00Z",
+    "updated_at": "2026-11-29T12:00:00Z",
+    "due_date": "2026-12-06",
+    "summary": "Routine cleanup ticket.",
+    "changelog": [
+      {
+        "timestamp": "2026-11-24T09:00:00Z",
+        "from": null,
+        "to": "To Do"
+      }
+    ]
+  }
+]

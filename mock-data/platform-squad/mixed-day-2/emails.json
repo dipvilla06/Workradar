@@ -1,0 +1,162 @@
+[
+  {
+    "id": "m2-eml-001",
+    "from_name": "David Park",
+    "from_email": "david.park@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Globex Corp Webhook Cutover — Manager sign-off needed by 2:00 PM today",
+    "timestamp": "2026-12-02T08:00:00Z",
+    "category": "escalation",
+    "body": "Priya — Globex Corp's webhook cutover requires engineering manager sign-off before 2:00 PM today."
+  },
+  {
+    "id": "m2-eml-002",
+    "from_name": "HR Operations",
+    "from_email": "hr@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "URGENT: Update your Q4 travel & expense profile in Workday",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "category": "decoy_noise",
+    "body": "URGENT reminder: Please review your travel & expense profile settings in Workday at your convenience."
+  },
+  {
+    "id": "m2-eml-004",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #4",
+    "timestamp": "2026-11-30T16:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-005",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #5",
+    "timestamp": "2026-12-01T05:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-006",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #6",
+    "timestamp": "2026-12-01T16:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-007",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #7",
+    "timestamp": "2026-12-01T20:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-008",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #8",
+    "timestamp": "2026-12-01T01:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-009",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #9",
+    "timestamp": "2026-11-30T06:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-010",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #10",
+    "timestamp": "2026-11-30T17:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-011",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #11",
+    "timestamp": "2026-11-30T11:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-012",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #12",
+    "timestamp": "2026-11-30T06:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-013",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #13",
+    "timestamp": "2026-12-01T21:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-014",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #14",
+    "timestamp": "2026-12-01T02:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-015",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #15",
+    "timestamp": "2026-12-01T12:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-016",
+    "from_name": "Weekly Digest",
+    "from_email": "digest@workradar.demo",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Platform digest #16",
+    "timestamp": "2026-12-01T08:00:00Z",
+    "category": "noise",
+    "body": "Informational digest."
+  },
+  {
+    "id": "m2-eml-003",
+    "from_name": "Acme Cloud Ops",
+    "from_email": "ops@acmecloud.example",
+    "to": "priya.nair@workradar.demo",
+    "subject": "Quick check on EU webhook retry header",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "category": "customer_escalation",
+    "body": "Hi Priya, can we keep the X-Webhook-Retry header in v3? Need your OK by EOD so our team can finalize config."
+  }
+]

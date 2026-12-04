@@ -1,0 +1,184 @@
+{
+  "team_name": "Platform Squad",
+  "organization": "WorkRadar Demo Corp",
+  "manager": {
+    "id": "u-priya",
+    "name": "Priya Nair",
+    "role": "Engineering Manager",
+    "email": "priya.nair@workradar.demo",
+    "slack_handle": "@priya",
+    "github_handle": "priyanair",
+    "jira_account": "priya.nair",
+    "tools": [
+      "Slack",
+      "Jira",
+      "GitHub",
+      "Email"
+    ]
+  },
+  "engineers": [
+    {
+      "id": "u-maya",
+      "name": "Maya Chen",
+      "role": "Senior Backend Engineer",
+      "email": "maya.chen@workradar.demo",
+      "slack_handle": "@maya",
+      "github_handle": "mayachen",
+      "jira_account": "maya.chen",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-devon",
+      "name": "Devon Brooks",
+      "role": "Backend Engineer",
+      "email": "devon.brooks@workradar.demo",
+      "slack_handle": "@devon",
+      "github_handle": "devonbrooks",
+      "jira_account": "devon.brooks",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-hannah",
+      "name": "Hannah Lin",
+      "role": "Frontend Engineer",
+      "email": "hannah.lin@workradar.demo",
+      "slack_handle": "@hannah",
+      "github_handle": "hannahlin",
+      "jira_account": "hannah.lin",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-samira",
+      "name": "Samira Haddad",
+      "role": "Data Infra Engineer",
+      "email": "samira.haddad@workradar.demo",
+      "slack_handle": "@samira",
+      "github_handle": "samirahaddad",
+      "jira_account": "samira.haddad",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-liam",
+      "name": "Liam Patel",
+      "role": "Auth & Platform Engineer",
+      "email": "liam.patel@workradar.demo",
+      "slack_handle": "@liam",
+      "github_handle": "liampatel",
+      "jira_account": "liam.patel",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-noah",
+      "name": "Noah Kim",
+      "role": "Site Reliability Engineer",
+      "email": "noah.kim@workradar.demo",
+      "slack_handle": "@noah",
+      "github_handle": "noahkim",
+      "jira_account": "noah.kim",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-rahul",
+      "name": "Rahul Sharma",
+      "role": "Checkout Engineer",
+      "email": "rahul.sharma@workradar.demo",
+      "slack_handle": "@rahul",
+      "github_handle": "rahulsharma",
+      "jira_account": "rahul.sharma",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-elena",
+      "name": "Elena Torres",
+      "role": "QA & Release Engineer",
+      "email": "elena.torres@workradar.demo",
+      "slack_handle": "@elena",
+      "github_handle": "elenatorres",
+      "jira_account": "elena.torres",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    },
+    {
+      "id": "u-marcus",
+      "name": "Marcus Vance",
+      "role": "Billing Services Engineer",
+      "email": "marcus.vance@workradar.demo",
+      "slack_handle": "@marcus",
+      "github_handle": "marcusvance",
+      "jira_account": "marcus.vance",
+      "tools": [
+        "Slack",
+        "Jira",
+        "GitHub"
+      ]
+    }
+  ],
+  "non_team_stakeholders": [
+    {
+      "id": "ext-david",
+      "name": "David Park",
+      "role": "VP of Engineering",
+      "email": "david.park@workradar.demo",
+      "type": "Internal Executive"
+    },
+    {
+      "id": "ext-cloudsec",
+      "name": "CloudSec Team",
+      "role": "Security Engineering",
+      "email": "cloudsec@workradar.demo",
+      "type": "Internal Partner Team"
+    },
+    {
+      "id": "ext-dba",
+      "name": "DBA On-Call",
+      "role": "Database Administration",
+      "email": "dba-oncall@workradar.demo",
+      "type": "Internal Partner Team"
+    },
+    {
+      "id": "ext-secops",
+      "name": "SecOps Compliance",
+      "role": "Security Operations",
+      "email": "secops@workradar.demo",
+      "type": "Internal Partner Team"
+    },
+    {
+      "id": "ext-northstar",
+      "name": "Northstar Enterprise",
+      "role": "Enterprise Customer",
+      "email": "ops@northstar.example",
+      "type": "External Customer"
+    }
+  ]
+}

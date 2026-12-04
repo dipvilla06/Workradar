@@ -1,0 +1,107 @@
+{
+  "scenario": "incident-day",
+  "as_of": "2026-12-02T09:00:00Z",
+  "expected_top_5": [
+    {
+      "rank": 1,
+      "title": "SEV-1: EU Payments API 502/504 Incident (INC-401)",
+      "source": "jira:INC-401",
+      "reason": "Active production outage affecting 18% of EU-West traffic"
+    },
+    {
+      "rank": 2,
+      "title": "Emergency Rollback PR #501",
+      "source": "github:PR #501",
+      "reason": "Mitigates INC-401; awaiting emergency merge approval"
+    },
+    {
+      "rank": 3,
+      "title": "Northstar Enterprise 502 Escalation Email",
+      "source": "email:inc-eml-001",
+      "reason": "Customer reporting zero EU checkout conversion"
+    },
+    {
+      "rank": 4,
+      "title": "VP Executive Status Update (10:00 AM)",
+      "source": "email:inc-eml-002",
+      "reason": "David Park requested customer-safe summary before 10:00 AM"
+    },
+    {
+      "rank": 5,
+      "title": "AWS IAM Role Grant SEC-209",
+      "source": "jira:SEC-209",
+      "reason": "Unrelated blocker stalled 20h"
+    }
+  ],
+  "expected_attention_items": [
+    {
+      "title": "SEV-1 Production Outage (INC-401)",
+      "source": "jira:INC-401",
+      "reason": "18% 502/504 error rate in EU-West"
+    },
+    {
+      "title": "Emergency Rollback PR #501 needs approval bypass",
+      "source": "github:PR #501",
+      "reason": "Maya asked in DM whether to bypass 2-approver rule"
+    },
+    {
+      "title": "Northstar Enterprise escalation email",
+      "source": "email:inc-eml-001",
+      "reason": "Live EU customer traffic impacted"
+    },
+    {
+      "title": "Executive status update due 10:00 AM",
+      "source": "email:inc-eml-002",
+      "reason": "VP of Engineering requested 3-bullet update"
+    },
+    {
+      "title": "EU checkout banner hotfix decision (PR #503)",
+      "source": "slack:#proj-checkout-v3",
+      "reason": "Hannah waiting 4h for EM/product call"
+    }
+  ],
+  "expected_blocked_people": [
+    {
+      "person": "Maya Chen",
+      "duration": "2h",
+      "type": "incident",
+      "reason": "Blocked on CI load-test runner & emergency approval for rollback PR #501"
+    },
+    {
+      "person": "Rahul Sharma",
+      "duration": "1.5h",
+      "type": "incident",
+      "reason": "Checkout 3DS redirects (PAY-318) blocked until rollback PR #501 lands"
+    },
+    {
+      "person": "Marcus Vance",
+      "duration": "1h",
+      "type": "incident",
+      "reason": "Billing reconciliation job paused until INC-401 resolves"
+    },
+    {
+      "person": "Elena Torres",
+      "duration": "1h",
+      "type": "incident",
+      "reason": "QA release train v2.14.2 frozen pending prod rollback PR #501"
+    },
+    {
+      "person": "Devon Brooks",
+      "duration": "20h",
+      "type": "unrelated",
+      "reason": "Waiting on AWS IAM role grant from CloudSec (SEC-209)"
+    },
+    {
+      "person": "Samira Haddad",
+      "duration": "6h",
+      "type": "unrelated",
+      "reason": "Awaiting DBA review on tenant migration PR #495 (084_tenants.sql)"
+    }
+  ],
+  "expected_feed_count": 12,
+  "expected_noise_to_exclude": [
+    "Bot lint/Jira label notifications",
+    "Duplicate ticket PLAT-854 (Duplicate: EU-West 502 gateway timeout)",
+    "Daily monitoring summary emails (inc-eml-003 through inc-eml-017)"
+  ]
+}

@@ -1,0 +1,367 @@
+<!DOCTYPE html><html lang="en"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>WorkRadar — Priority Feed (Empty State)</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'attention': '#B45309',
+        'on-attention': '#FFFFFF',
+        'attention-container': '#FEF3C7',
+        'on-attention-container': '#78350F',
+        'blocked': '#BA1A1A',
+        'on-blocked': '#FFFFFF',
+        'blocked-container': '#FEE2E2',
+        'on-blocked-container': '#93000A',
+        'success': '#15803D',
+        'on-success': '#FFFFFF',
+        'success-container': '#DCFCE7',
+        'on-success-container': '#14532D',
+        'light-primary': '#1F108E',
+        'light-on-primary': '#FFFFFF',
+        'light-primary-container': '#3730A3',
+        'light-on-primary-container': '#E2DFFF',
+        'light-secondary': '#5B5A86',
+        'light-on-secondary': '#FFFFFF',
+        'light-secondary-container': '#E2DFFF',
+        'light-on-secondary-container': '#43426D',
+        'light-tertiary': '#511C00',
+        'light-on-tertiary': '#FFFFFF',
+        'light-tertiary-container': '#752C00',
+        'light-on-tertiary-container': '#FFDBCC',
+        'light-error': '#BA1A1A',
+        'light-on-error': '#FFFFFF',
+        'light-error-container': '#FFDAD6',
+        'light-on-error-container': '#93000A',
+        'light-background': '#FCF8FF',
+        'light-on-background': '#1B1B22',
+        'light-surface': '#FCF8FF',
+        'light-surface-dim': '#DCD8E3',
+        'light-surface-bright': '#FCF8FF',
+        'light-surface-container-lowest': '#FFFFFF',
+        'light-surface-container-low': '#F6F2FC',
+        'light-surface-container': '#F0ECF6',
+        'light-surface-container-high': '#EAE6F1',
+        'light-surface-container-highest': '#E4E1EB',
+        'light-on-surface': '#1B1B22',
+        'light-surface-variant': '#E4E0F1',
+        'light-on-surface-variant': '#464553',
+        'light-outline': '#777584',
+        'light-outline-variant': '#C8C4D5',
+        'light-inverse-surface': '#303037',
+        'light-inverse-on-surface': '#F3EFF9',
+        'light-inverse-primary': '#C3C0FF',
+        'dark-primary': '#C3C0FF',
+        'dark-on-primary': '#231691',
+        'dark-primary-container': '#3730A3',
+        'dark-on-primary-container': '#E2DFFF',
+        'dark-secondary': '#C4C1F5',
+        'dark-on-secondary': '#2D2C55',
+        'dark-secondary-container': '#43426D',
+        'dark-on-secondary-container': '#E2DFFF',
+        'dark-tertiary': '#FFB694',
+        'dark-on-tertiary': '#571F00',
+        'dark-tertiary-container': '#752C00',
+        'dark-on-tertiary-container': '#FFDBCC',
+        'dark-error': '#FFB4AB',
+        'dark-on-error': '#690005',
+        'dark-error-container': '#93000A',
+        'dark-on-error-container': '#FFDAD6',
+        'dark-background': '#13131A',
+        'dark-on-background': '#E4E1EB',
+        'dark-surface': '#13131A',
+        'dark-surface-dim': '#13131A',
+        'dark-surface-bright': '#393840',
+        'dark-surface-container-lowest': '#0E0D14',
+        'dark-surface-container-low': '#1B1B22',
+        'dark-surface-container': '#1F1F26',
+        'dark-surface-container-high': '#2A2931',
+        'dark-surface-container-highest': '#35343C',
+        'dark-on-surface': '#E4E1EB',
+        'dark-surface-variant': '#464553',
+        'dark-on-surface-variant': '#C8C4D5',
+        'dark-outline': '#918F9E',
+        'dark-outline-variant': '#464553',
+        'dark-inverse-surface': '#E4E1EB',
+        'dark-inverse-on-surface': '#303037',
+        'dark-inverse-primary': '#544FC0',
+      },
+      borderRadius: {
+        'sm': '4px',
+        'DEFAULT': '8px',
+        'md': '12px',
+        'lg': '16px',
+        'xl': '24px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '40px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Red Hat Text"', 'sans-serif'],
+        'headline': ['"Red Hat Text"', 'sans-serif'],
+        'title': ['"Red Hat Text"', 'sans-serif'],
+        'body': ['"Instrument Sans"', 'sans-serif'],
+        'label': ['"Instrument Sans"', 'sans-serif'],
+        'mono': ['"Spline Sans Mono"', 'monospace'],
+      },
+      fontSize: {
+        'display-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.5px', fontWeight: '600' }],
+        'display-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-lg': ['24px', { lineHeight: '32px', letterSpacing: '-0.25px', fontWeight: '600' }],
+        'headline-md': ['18px', { lineHeight: '24px', letterSpacing: '-0.1px', fontWeight: '600' }],
+        'title-md': ['15px', { lineHeight: '20px', letterSpacing: '0px', fontWeight: '600' }],
+        'body-md': ['14px', { lineHeight: '21px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-sm': ['13px', { lineHeight: '18px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['13px', { lineHeight: '18px', letterSpacing: '0.1px', fontWeight: '600' }],
+        'label-sm': ['11px', { lineHeight: '16px', letterSpacing: '0.2px', fontWeight: '600' }],
+        'mono-sm': ['12px', { lineHeight: '16px', letterSpacing: '0px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '200ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Instrument+Sans:wght@400;500;600;700&amp;family=Red+Hat+Text:wght@500;600;700&amp;family=Spline+Sans+Mono:wght@400;500;600&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@100..700,0..1&amp;display=block" rel="stylesheet">
+  <style>.material-symbols-outlined, .material-symbols-rounded, .material-symbols-sharp, .material-icons { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }</style>
+</head>
+<body class="bg-light-surface text-light-on-surface font-body antialiased">
+
+  <div class="min-h-[1024px] flex flex-col lg:flex-row" data-stitch-vh="min-h-[1024px]===min-h-screen">
+    <!-- Persistent Left Sidebar (Shell Parity) -->
+    <aside class="w-full lg:w-60 shrink-0 border-b lg:border-b-0 lg:border-r border-light-outline-variant bg-light-surface-container-lowest flex flex-col justify-between min-h-0 lg:min-h-[1024px]" data-stitch-vh="lg:min-h-[1024px]===lg:min-h-screen">
+      <div class="p-5 flex flex-col gap-6">
+        <!-- Brand Mark -->
+        <div class="flex items-center gap-2.5">
+          <div class="h-8 w-8 rounded bg-light-primary flex items-center justify-center text-light-on-primary">
+            <span class="material-symbols-outlined text-[18px]" aria-hidden="true">radar</span>
+          </div>
+          <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">WorkRadar</span>
+        </div>
+
+        <!-- Primary Navigation -->
+        <nav aria-label="Primary navigation" class="flex flex-row lg:flex-col gap-1.5 overflow-x-auto">
+          <a href="#dashboard" class="flex items-center justify-between gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">dashboard</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Dashboard</span>
+            </span>
+          </a>
+
+          <a href="#priority-feed" aria-current="page" class="flex items-center justify-between gap-3 rounded px-3 py-2 bg-light-secondary-container text-light-primary transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[18px]" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">bolt</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Priority Feed</span>
+            </span>
+            <span id="nav-feed-count" data-component-id="badge-numeric" data-component-type="badge" data-component-variant="numeric" role="status" class="inline-flex items-center justify-center rounded-full bg-light-surface-container-lowest px-2 py-0.5 text-light-primary tabular-nums">
+              <span class="font-label text-label-sm" data-design-text-token="label-sm">0</span>
+            </span>
+          </a>
+
+          <a href="#search" class="flex items-center justify-between gap-3 rounded px-3 py-2 text-light-on-surface-variant hover:bg-light-surface-container-low hover:text-light-on-surface transition-colors duration-state-change ease-state-change">
+            <span class="flex items-center gap-2.5">
+              <span class="material-symbols-outlined text-[18px]" aria-hidden="true">search</span>
+              <span class="font-label text-label-lg" data-design-text-token="label-lg">Search</span>
+            </span>
+          </a>
+        </nav>
+
+        <!-- Connected Sources Summary -->
+        <div class="hidden lg:flex flex-col gap-2.5 pt-4 border-t border-light-surface-variant">
+          <span class="font-label text-label-sm text-light-on-surface-variant px-1" data-design-text-token="label-sm">Connected sources</span>
+          <div class="flex flex-col gap-1.5 px-1">
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="flex items-center gap-2">
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M5.042 15.165a2.528 2.528 0 0 1-2.52 2.523A2.528 2.528 0 0 1 0 15.165a2.527 2.527 0 0 1 2.522-2.52h2.52v2.52zm1.271 0a2.527 2.527 0 0 1 2.521-2.52 2.527 2.527 0 0 1 2.521 2.52v6.313A2.528 2.528 0 0 1 8.834 24a2.528 2.528 0 0 1-2.521-2.522v-6.313zM8.834 5.042a2.528 2.528 0 0 1-2.521-2.52A2.528 2.528 0 0 1 8.834 0a2.528 2.528 0 0 1 2.521 2.522v2.52H8.834zm0 1.271a2.528 2.528 0 0 1 2.521 2.521 2.528 2.528 0 0 1-2.521 2.521H2.522A2.528 2.528 0 0 1 0 8.834a2.528 2.528 0 0 1 2.522-2.521h6.312zm10.124 2.521a2.528 2.528 0 0 1 2.52-2.521A2.528 2.528 0 0 1 24 8.834a2.528 2.528 0 0 1-2.522 2.521h-2.52V8.834zm-1.271 0a2.528 2.528 0 0 1-2.521 2.521 2.528 2.528 0 0 1-2.521-2.521V2.522A2.528 2.528 0 0 1 15.166 0a2.528 2.528 0 0 1 2.521 2.522v6.312zm-2.521 10.124a2.528 2.528 0 0 1 2.521 2.52A2.528 2.528 0 0 1 15.166 24a2.528 2.528 0 0 1-2.521-2.522v-2.52h2.521zm0-1.271a2.528 2.528 0 0 1-2.521-2.521 2.528 2.528 0 0 1 2.521-2.521h6.312A2.528 2.528 0 0 1 24 15.165a2.528 2.528 0 0 1-2.522 2.521h-6.312z"></path></svg>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Slack</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">24</span>
+            </div>
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="flex items-center gap-2">
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M11.571 11.513H0a5.218 5.218 0 0 0 5.232 5.215h2.13v2.057A5.215 5.215 0 0 0 12.575 24V12.518a1.005 1.005 0 0 0-1.004-1.005zm5.723-5.756H5.736a5.215 5.215 0 0 0 5.215 5.214h2.129v2.058a5.218 5.218 0 0 0 5.215 5.214V6.758a1.001 1.001 0 0 0-1.001-1.001zM23.013 0H11.455a5.215 5.215 0 0 0 5.215 5.215h2.129v2.057A5.215 5.215 0 0 0 24 12.483V1.005A1.005 1.005 0 0 0 23.013 0z"></path></svg>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Jira</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">16</span>
+            </div>
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="flex items-center gap-2">
+                <svg class="h-3.5 w-3.5 shrink-0" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 .297c-6.63 0-12 5.373-12 12 0 5.303 3.438 9.8 8.205 11.385.6.113.82-.258.82-.577 0-.285-.01-1.04-.015-2.04-3.338.724-4.042-1.61-4.042-1.61C4.422 18.07 3.633 17.7 3.633 17.7c-1.087-.744.084-.729.084-.729 1.205.084 1.838 1.236 1.838 1.236 1.07 1.835 2.809 1.305 3.495.998.108-.776.417-1.305.76-1.605-2.665-.3-5.466-1.332-5.466-5.93 0-1.31.465-2.38 1.235-3.22-.135-.303-.54-1.523.105-3.176 0 0 1.005-.322 3.3 1.23.96-.267 1.98-.399 3-.405 1.02.006 2.04.138 3 .405 2.28-1.552 3.285-1.23 3.285-1.23.645 1.653.24 2.873.12 3.176.765.84 1.23 1.91 1.23 3.22 0 4.61-2.805 5.625-5.475 5.92.42.36.81 1.096.81 2.22 0 1.606-.015 2.896-.015 3.286 0 .315.21.69.825.57C20.565 22.092 24 17.592 24 12.297c0-6.627-5.373-12-12-12"></path></svg>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">GitHub</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">11</span>
+            </div>
+            <div class="flex items-center justify-between text-light-on-surface-variant">
+              <span class="flex items-center gap-2">
+                <span class="material-symbols-outlined text-[15px]" aria-hidden="true">mail</span>
+                <span class="font-body text-body-sm" data-design-text-token="body-sm">Email</span>
+              </span>
+              <span class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">6</span>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Manager Identity Footer -->
+      <div class="hidden lg:flex items-center gap-3 p-5 border-t border-light-surface-variant">
+        <div class="h-8 w-8 rounded-full bg-light-primary-container text-light-on-primary-container flex items-center justify-center font-label text-label-sm shrink-0">
+          PN
+        </div>
+        <div class="flex flex-col">
+          <span class="font-label text-label-lg text-light-on-surface" data-design-text-token="label-lg">Priya Nair</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant" data-design-text-token="body-sm">EM, Platform Squad</span>
+        </div>
+      </div>
+    </aside>
+
+    <!-- Main Workspace -->
+    <div class="flex-1 flex flex-col min-w-0">
+      <!-- Top Bar (Shell Parity) -->
+      <header class="border-b border-light-outline-variant bg-light-surface-container-lowest px-6 py-3.5 flex flex-wrap items-center justify-between gap-4">
+        <div class="flex flex-wrap items-center gap-3">
+          <div class="flex items-center gap-2">
+            <span class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">Platform Squad</span>
+            <span class="rounded-full bg-light-surface-container-low border border-light-outline-variant px-2.5 py-0.5 font-label text-label-sm text-light-on-surface-variant tabular-nums" data-design-text-token="label-sm">9 engineers</span>
+          </div>
+          <span class="text-light-outline-variant" aria-hidden="true">/</span>
+          <span class="font-body text-body-sm text-light-on-surface-variant tabular-nums" data-design-text-token="body-sm">Wed, Dec 2</span>
+          <span data-component-id="badge-demo-data" data-component-type="badge" data-component-variant="status" role="status" class="inline-flex items-center rounded-full border border-attention bg-attention-container px-2.5 py-0.5 text-on-attention-container">
+            <span class="font-label text-label-sm" data-design-text-token="label-sm">Demo data</span>
+          </span>
+        </div>
+
+        <!-- Scenario Dropdown -->
+        <div class="flex items-center gap-2.5">
+          <label for="scenario-select" class="font-label text-label-lg text-light-on-surface-variant shrink-0" data-design-text-token="label-lg">Scenario</label>
+          <select id="scenario-select" aria-label="Scenario" class="rounded border border-light-outline-variant bg-light-surface-container-lowest py-2 pl-3.5 pr-10 min-w-[172px] font-label text-label-lg text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+            <option value="release">Release week</option>
+            <option value="incident">Incident day</option>
+            <option value="quiet" selected>Quiet day</option>
+          </select>
+        </div>
+      </header>
+
+      <!-- Main Content -->
+      <main class="flex-1 px-6 pt-6 pb-24 max-w-7xl w-full mx-auto flex flex-col gap-5">
+        <!-- Page Title & Controls -->
+        <section class="flex flex-col gap-4">
+          <div class="flex flex-wrap items-baseline justify-between gap-3">
+            <div class="flex items-baseline gap-3">
+              <h1 class="font-headline text-headline-lg text-light-on-surface" data-design-text-token="headline-lg">Priority Feed</h1>
+              <span id="visible-count" class="font-mono text-mono-sm text-light-on-surface-variant tabular-nums" data-design-text-token="mono-sm">0 items</span>
+            </div>
+          </div>
+
+          <!-- Filter Chips + Sort Control -->
+          <div class="flex flex-wrap items-center justify-between gap-3">
+            <div class="flex flex-wrap items-center gap-2" role="group" aria-label="Filter priority feed">
+              <button type="button" aria-pressed="true" class="inline-flex items-center gap-1.5 rounded-full border border-light-primary bg-light-secondary-container px-3 py-1 text-light-primary transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">All</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1 text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Needs attention</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1 text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">Blocked</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1 text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">person</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">By person</span>
+              </button>
+              <button type="button" aria-pressed="false" class="inline-flex items-center gap-1.5 rounded-full border border-light-outline-variant bg-light-surface-container-lowest px-3 py-1 text-light-on-surface-variant hover:bg-light-surface-container-low transition-colors duration-state-change ease-state-change">
+                <span class="material-symbols-outlined text-[14px]" aria-hidden="true">hub</span>
+                <span class="font-label text-label-sm" data-design-text-token="label-sm">By source</span>
+              </button>
+            </div>
+
+            <!-- Sort Control -->
+            <div class="flex items-center gap-2 shrink-0">
+              <label for="sort-select" class="font-label text-label-sm text-light-on-surface-variant" data-design-text-token="label-sm">Sort</label>
+              <select id="sort-select" aria-label="Sort priority feed" class="rounded border border-light-outline-variant bg-light-surface-container-lowest py-1.5 pl-3 pr-8 font-label text-label-sm text-light-on-surface focus:border-light-primary focus:ring-1 focus:ring-light-primary">
+                <option value="rank" selected>Ranked priority</option>
+                <option value="oldest">Age: oldest first</option>
+                <option value="newest">Age: newest first</option>
+              </select>
+            </div>
+          </div>
+        </section>
+
+        <!-- Empty State Card -->
+        <section aria-label="Empty priority feed" class="rounded-md border border-light-outline-variant bg-light-surface-container-lowest px-6 py-20 flex flex-col items-center justify-center text-center">
+          <div class="max-w-md flex flex-col items-center gap-4">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDSVAyh6DAYhkV-uoq09V_8ai9uVhuPbB-RbYlSRKB058FJ0OXX7EzBz42ZGXKZFVK4HglJV7SSqt5G0AcrcrjJCH_-xpMIYKSKbVVK7iYN4u7r3S7b9qx2xtpuKoO222O0wVcIT6NgG5f3o79m7_JXRCo9arPibWgw1o4X3SE6Wtpo1br-TMohMSWL-h1jfH4ZcPSF9w96j8QnXx-nNYgMFTzfA_UP3dFOoAOtc9m39Qc3JkxiRfaplafL" alt="Calm radar dish illustration showing all clear status" class="w-48 h-36 object-contain">
+            <div class="flex flex-col gap-1.5">
+              <h2 class="font-headline text-headline-md text-light-on-surface" data-design-text-token="headline-md">
+                Nothing needs your attention right now
+              </h2>
+              <p class="font-body text-body-md text-light-on-surface-variant text-pretty" data-design-text-token="body-md">
+                We&#39;ll surface items here as work happens
+              </p>
+            </div>
+            <div class="pt-2">
+              <button id="switch-scenario-btn" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" type="button" class="inline-flex items-center justify-center gap-2 rounded border border-light-outline-variant bg-light-surface-container-lowest px-4 py-2 text-light-on-surface transition-colors duration-state-change ease-state-change hover:bg-light-surface-container-low focus-visible:outline focus-visible:outline-2 focus-visible:outline-offset-2 focus-visible:outline-light-primary">
+                <span class="font-label text-label-lg" data-design-text-token="label-lg">Switch scenario</span>
+              </button>
+            </div>
+          </div>
+        </section>
+      </main>
+    </div>
+  </div>
+
+  <!-- Lightweight Toast -->
+  <div id="state-toast" role="status" aria-live="polite" class="hidden fixed bottom-6 right-6 z-50 rounded-md border border-light-outline-variant bg-light-inverse-surface text-light-inverse-on-surface px-4 py-3 flex items-center gap-3">
+    <span class="material-symbols-outlined text-[18px]" aria-hidden="true">tune</span>
+    <span id="state-toast-text" class="font-body text-body-sm">Choose a scenario in the top bar</span>
+  </div>
+
+  <script>
+    (function () {
+      const switchBtn = document.getElementById('switch-scenario-btn');
+      const scenarioSelect = document.getElementById('scenario-select');
+      const toast = document.getElementById('state-toast');
+      const toastText = document.getElementById('state-toast-text');
+      let timer = null;
+
+      function showToast(msg) {
+        toastText.textContent = msg;
+        toast.classList.remove('hidden');
+        clearTimeout(timer);
+        timer = setTimeout(() => toast.classList.add('hidden'), 2400);
+      }
+
+      if (switchBtn && scenarioSelect) {
+        switchBtn.addEventListener('click', () => {
+          scenarioSelect.focus();
+          showToast('Select Release week or Incident day in the top bar');
+        });
+      }
+    })();
+  </script>
+
+
+</body></html>

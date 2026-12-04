@@ -1,0 +1,33 @@
+{
+  "scenario": "quiet-day",
+  "as_of": "2026-12-02T09:00:00Z",
+  "expected_top_5": [
+    {
+      "rank": 1,
+      "title": "Polish checkout receipt modal spacing (PLAT-901)",
+      "source": "jira:PLAT-901",
+      "reason": "Low-urgency UI polish on track"
+    },
+    {
+      "rank": 2,
+      "title": "Add unit tests for billing retry helper (PR #510)",
+      "source": "github:PR #510",
+      "reason": "Approved, CI passing, ready to merge"
+    },
+    {
+      "rank": 3,
+      "title": "Schedule routine Terraform state backup (PLAT-903)",
+      "source": "jira:PLAT-903",
+      "reason": "Low-urgency infra hygiene"
+    }
+  ],
+  "expected_attention_items": [],
+  "expected_blocked_people": [],
+  "expected_feed_count": 4,
+  "expected_noise_to_exclude": [
+    "DECOY: Datadog Bot '[RESOLVED] ALERT: High p95 latency on eu-west-2' (auto-recovered in 18s)",
+    "DECOY: Email 'URGENT: Annual Security Awareness Training due Dec 18' (routine HR training, not an engineering escalation)",
+    "DECOY: Heated but harmless monorepo vs. micro-repo Slack debate in #eng-general",
+    "Routine Dependabot/Jira bot notifications and newsletters"
+  ]
+}

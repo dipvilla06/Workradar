@@ -1,0 +1,274 @@
+[
+  {
+    "pr_number": 501,
+    "title": "HOTFIX: Rollback Payments API v3 dual-write timeout (v2.14.1)",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "open",
+    "review_state": "awaiting_emergency_approval",
+    "approvals": 0,
+    "ci_status": "running",
+    "created_at": "2026-12-02T07:15:00Z",
+    "age_hours": 2,
+    "age_label": "2h",
+    "summary": "Emergency rollback for INC-401 EU-West 502/504 errors.",
+    "files_changed": [
+      "services/payments/v3/dual_write.py"
+    ]
+  },
+  {
+    "pr_number": 495,
+    "title": "Tenant schema migration for payments v3 (084_tenants.sql)",
+    "author": "Samira Haddad",
+    "author_id": "u-samira",
+    "status": "open",
+    "review_state": "awaiting_dba_review",
+    "approvals": 0,
+    "ci_status": "passing",
+    "created_at": "2026-12-02T03:00:00Z",
+    "age_hours": 6,
+    "age_label": "6h",
+    "summary": "Blocked 6h awaiting DBA sign-off on 084_tenants.sql.",
+    "files_changed": [
+      "migrations/084_tenants.sql"
+    ]
+  },
+  {
+    "pr_number": 503,
+    "title": "Hide EU checkout promo banner during INC-401",
+    "author": "Hannah Lin",
+    "author_id": "u-hannah",
+    "status": "open",
+    "review_state": "awaiting_review",
+    "approvals": 0,
+    "ci_status": "passing",
+    "created_at": "2026-12-02T06:00:00Z",
+    "age_hours": 3,
+    "age_label": "3h",
+    "summary": "Awaiting Priya/product decision on EU checkout banner.",
+    "files_changed": [
+      "web/checkout/banner.tsx"
+    ]
+  },
+  {
+    "pr_number": 485,
+    "title": "Routine chore #485",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T12:00:00Z",
+    "age_hours": 48,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 486,
+    "title": "Routine chore #486",
+    "author": "Devon Brooks",
+    "author_id": "u-devon",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T15:00:00Z",
+    "age_hours": 45,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 487,
+    "title": "Routine chore #487",
+    "author": "Hannah Lin",
+    "author_id": "u-hannah",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T19:00:00Z",
+    "age_hours": 36,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 488,
+    "title": "Routine chore #488",
+    "author": "Samira Haddad",
+    "author_id": "u-samira",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-02T03:00:00Z",
+    "age_hours": 17,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 489,
+    "title": "Routine chore #489",
+    "author": "Liam Patel",
+    "author_id": "u-liam",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T13:00:00Z",
+    "age_hours": 18,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 490,
+    "title": "Routine chore #490",
+    "author": "Noah Kim",
+    "author_id": "u-noah",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-29T19:00:00Z",
+    "age_hours": 55,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 491,
+    "title": "Routine chore #491",
+    "author": "Rahul Sharma",
+    "author_id": "u-rahul",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-11-30T06:00:00Z",
+    "age_hours": 29,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 492,
+    "title": "Routine chore #492",
+    "author": "Elena Torres",
+    "author_id": "u-elena",
+    "status": "merged",
+    "review_state": "approved",
+    "approvals": 2,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T11:00:00Z",
+    "age_hours": 55,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 493,
+    "title": "Routine chore #493",
+    "author": "Marcus Vance",
+    "author_id": "u-marcus",
+    "status": "open",
+    "review_state": "in_review",
+    "approvals": 1,
+    "ci_status": "passing",
+    "created_at": "2026-12-02T03:00:00Z",
+    "age_hours": 59,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 494,
+    "title": "Routine chore #494",
+    "author": "Maya Chen",
+    "author_id": "u-maya",
+    "status": "open",
+    "review_state": "in_review",
+    "approvals": 1,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T01:00:00Z",
+    "age_hours": 36,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 515,
+    "title": "Routine chore #515",
+    "author": "Devon Brooks",
+    "author_id": "u-devon",
+    "status": "open",
+    "review_state": "in_review",
+    "approvals": 1,
+    "ci_status": "passing",
+    "created_at": "2026-12-02T03:00:00Z",
+    "age_hours": 59,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 496,
+    "title": "Routine chore #496",
+    "author": "Hannah Lin",
+    "author_id": "u-hannah",
+    "status": "open",
+    "review_state": "in_review",
+    "approvals": 1,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T11:00:00Z",
+    "age_hours": 16,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  },
+  {
+    "pr_number": 497,
+    "title": "Routine chore #497",
+    "author": "Samira Haddad",
+    "author_id": "u-samira",
+    "status": "open",
+    "review_state": "in_review",
+    "approvals": 1,
+    "ci_status": "passing",
+    "created_at": "2026-12-01T05:00:00Z",
+    "age_hours": 40,
+    "age_label": "1 day",
+    "summary": "Non-incident PR.",
+    "files_changed": [
+      "README.md"
+    ]
+  }
+]

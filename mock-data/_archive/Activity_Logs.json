@@ -1,0 +1,202 @@
+[
+  {
+    "activity_id": "A001",
+    "timestamp": "2026-11-28 14:00",
+    "activity_type": "Task completed",
+    "related_id": "T001",
+    "actor_id": "U006",
+    "description": "Completed responsive navigation"
+  },
+  {
+    "activity_id": "A002",
+    "timestamp": "2026-11-29 12:00",
+    "activity_type": "Design approved",
+    "related_id": "T002",
+    "actor_id": "U004",
+    "description": "Homepage UI approved by product"
+  },
+  {
+    "activity_id": "A003",
+    "timestamp": "2026-11-30 23:00",
+    "activity_type": "Pull request merged",
+    "related_id": "T025",
+    "actor_id": "U002",
+    "description": "Merged analytics chart components"
+  },
+  {
+    "activity_id": "A004",
+    "timestamp": "2026-11-30 03:00",
+    "activity_type": "Build failed",
+    "related_id": "T010",
+    "actor_id": "U007",
+    "description": "Android pipeline failed during packaging"
+  },
+  {
+    "activity_id": "A005",
+    "timestamp": "2026-11-28 17:00",
+    "activity_type": "Task blocked",
+    "related_id": "T017",
+    "actor_id": "U003",
+    "description": "Authentication token issue needs vendor credentials"
+  },
+  {
+    "activity_id": "A006",
+    "timestamp": "2026-11-29 04:00",
+    "activity_type": "Code review requested",
+    "related_id": "T015",
+    "actor_id": "U002",
+    "description": "Requested review for profile screen changes"
+  },
+  {
+    "activity_id": "A007",
+    "timestamp": "2026-11-29 12:00",
+    "activity_type": "Comment added",
+    "related_id": "T021",
+    "actor_id": "U005",
+    "description": "Added payment test scenario notes"
+  },
+  {
+    "activity_id": "A008",
+    "timestamp": "2026-11-30 04:00",
+    "activity_type": "Milestone completed",
+    "related_id": "P004",
+    "actor_id": "U008",
+    "description": "Analytics dashboard milestone 2 completed"
+  },
+  {
+    "activity_id": "A009",
+    "timestamp": "2026-11-29 20:00",
+    "activity_type": "Task reassigned",
+    "related_id": "T007",
+    "actor_id": "U001",
+    "description": "Assigned regression testing follow-up"
+  },
+  {
+    "activity_id": "A010",
+    "timestamp": "2026-11-29 04:00",
+    "activity_type": "Pull request opened",
+    "related_id": "T009",
+    "actor_id": "U009",
+    "description": "Opened fix for Android login crash"
+  },
+  {
+    "activity_id": "A011",
+    "timestamp": "2026-11-30 10:00",
+    "activity_type": "Deadline at risk",
+    "related_id": "T018",
+    "actor_id": "U009",
+    "description": "Payment gateway sandbox setup is behind schedule"
+  },
+  {
+    "activity_id": "A012",
+    "timestamp": "2026-11-30 12:00",
+    "activity_type": "Design updated",
+    "related_id": "P002",
+    "actor_id": "U004",
+    "description": "Uploaded revised app store screenshots"
+  },
+  {
+    "activity_id": "A013",
+    "timestamp": "2026-11-28 23:00",
+    "activity_type": "Task completed",
+    "related_id": "T031",
+    "actor_id": "U012",
+    "description": "Published dashboard user guide"
+  },
+  {
+    "activity_id": "A014",
+    "timestamp": "2026-11-30 11:00",
+    "activity_type": "Review pending",
+    "related_id": "T004",
+    "actor_id": "U005",
+    "description": "Accessibility review awaiting sign-off"
+  },
+  {
+    "activity_id": "A015",
+    "timestamp": "2026-11-29 02:00",
+    "activity_type": "Vendor dependency",
+    "related_id": "T024",
+    "actor_id": "U001",
+    "description": "Escalated request for payment credentials"
+  },
+  {
+    "activity_id": "A016",
+    "timestamp": "2026-11-29 03:00",
+    "activity_type": "Task completed",
+    "related_id": "T029",
+    "actor_id": "U002",
+    "description": "Performance optimization merged"
+  },
+  {
+    "activity_id": "A017",
+    "timestamp": "2026-11-29 14:00",
+    "activity_type": "Comment added",
+    "related_id": "T028",
+    "actor_id": "U005",
+    "description": "Reported mismatch in dashboard metric totals"
+  },
+  {
+    "activity_id": "A018",
+    "timestamp": "2026-11-30 18:00",
+    "activity_type": "Task started",
+    "related_id": "T027",
+    "actor_id": "U010",
+    "description": "Started date range filter implementation"
+  },
+  {
+    "activity_id": "A019",
+    "timestamp": "2026-11-28 13:00",
+    "activity_type": "Pull request merged",
+    "related_id": "T026",
+    "actor_id": "U003",
+    "description": "Merged analytics API endpoint"
+  },
+  {
+    "activity_id": "A020",
+    "timestamp": "2026-11-28 03:00",
+    "activity_type": "QA update",
+    "related_id": "T014",
+    "actor_id": "U011",
+    "description": "Offline sync testing found two edge cases"
+  },
+  {
+    "activity_id": "A021",
+    "timestamp": "2026-11-30 08:00",
+    "activity_type": "Task blocked",
+    "related_id": "T010",
+    "actor_id": "U006",
+    "description": "Push notification fix depends on new build"
+  },
+  {
+    "activity_id": "A022",
+    "timestamp": "2026-11-28 23:00",
+    "activity_type": "Task completed",
+    "related_id": "T005",
+    "actor_id": "U004",
+    "description": "Design system tokens finalized"
+  },
+  {
+    "activity_id": "A023",
+    "timestamp": "2026-11-30 13:00",
+    "activity_type": "Code review requested",
+    "related_id": "T003",
+    "actor_id": "U006",
+    "description": "Requested review of landing page components"
+  },
+  {
+    "activity_id": "A024",
+    "timestamp": "2026-11-28 01:00",
+    "activity_type": "Project update",
+    "related_id": "P001",
+    "actor_id": "U001",
+    "description": "Website redesign remains on track"
+  },
+  {
+    "activity_id": "A025",
+    "timestamp": "2026-11-29 10:00",
+    "activity_type": "Escalation",
+    "related_id": "P003",
+    "actor_id": "U001",
+    "description": "Payment integration flagged as critical risk"
+  }
+]

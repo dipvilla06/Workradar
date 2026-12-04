@@ -1,0 +1,37 @@
+[
+  {
+    "comment_id": "C001",
+    "task_id": "T017",
+    "author_id": "U003",
+    "timestamp": "2026-12-01 09:10",
+    "comment": "Blocked until vendor shares valid sandbox credentials."
+  },
+  {
+    "comment_id": "C002",
+    "task_id": "T010",
+    "author_id": "U006",
+    "timestamp": "2026-12-01 09:25",
+    "comment": "Need a fresh Android build to reproduce and verify the notification issue."
+  },
+  {
+    "comment_id": "C003",
+    "task_id": "T028",
+    "author_id": "U005",
+    "timestamp": "2026-12-01 10:50",
+    "comment": "Please confirm the aggregation logic for the monthly totals."
+  },
+  {
+    "comment_id": "C004",
+    "task_id": "T003",
+    "author_id": "U006",
+    "timestamp": "2026-12-01 11:00",
+    "comment": "Responsive navigation is ready; requesting code review."
+  },
+  {
+    "comment_id": "C005",
+    "task_id": "T021",
+    "author_id": "U005",
+    "timestamp": "2026-12-01 11:20",
+    "comment": "Added negative and timeout scenarios to the test plan."
+  }
+]

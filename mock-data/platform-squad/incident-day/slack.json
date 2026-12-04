@@ -1,0 +1,2286 @@
+[
+  {
+    "id": "inc-slk-0151",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T08:18:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0033",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T08:19:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0043",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T08:20:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0061",
+    "channel": "#eng-general",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T08:27:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0094",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T08:32:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0095",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T08:48:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0071",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T08:59:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0085",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T08:59:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0135",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T09:04:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0069",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T09:13:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0139",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:37:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0067",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:52:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0109",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T09:52:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0116",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T10:04:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0058",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T10:05:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0172",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:07:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0103",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T10:40:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0051",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T10:55:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0158",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T10:55:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0141",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T11:02:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0070",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T11:32:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0150",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T11:40:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0022",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T11:51:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0168",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T12:05:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0029",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T12:28:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0129",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T12:33:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0049",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T12:34:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0057",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T12:50:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0170",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T12:52:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0007",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T13:00:00Z",
+    "text": "Still blocked 20h on AWS IAM role grant from CloudSec for KMS envelope encryption (SEC-209 / ENG-419).",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "unrelated"
+    ]
+  },
+  {
+    "id": "inc-slk-0089",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T13:00:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0112",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T13:05:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0027",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T13:20:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0100",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T13:40:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0171",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T13:42:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0050",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T13:56:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0086",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T14:05:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0066",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T14:36:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0105",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T14:38:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0030",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T15:20:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0015",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T15:25:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0125",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T15:25:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0044",
+    "channel": "#eng-general",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T15:30:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0045",
+    "channel": "#release-214",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T15:32:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0036",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:35:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0098",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T15:36:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0017",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:39:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0142",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T15:48:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0073",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T15:52:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0165",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T15:56:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0134",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T15:59:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0088",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T16:01:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0113",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T16:03:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0026",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T16:09:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0097",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T16:44:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0143",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T17:05:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0031",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T17:27:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0084",
+    "channel": "#infra-ops",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T17:29:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0090",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T17:39:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0024",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T17:44:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0055",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T17:58:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0147",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T18:27:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0106",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T18:28:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0037",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T18:36:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0092",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T18:37:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0104",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T18:43:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0123",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T18:46:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0047",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T18:48:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0021",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T18:54:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0046",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T18:58:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0169",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T19:25:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0056",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T19:38:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0161",
+    "channel": "#release-214",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T19:39:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0093",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T19:40:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0087",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T20:02:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0041",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T20:26:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0127",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T20:34:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0078",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T20:58:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0054",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T20:59:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0048",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T21:17:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0059",
+    "channel": "#eng-general",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T21:18:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0146",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:25:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0032",
+    "channel": "#eng-general",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:28:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0173",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T21:28:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0118",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:33:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0148",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T21:47:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0072",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T22:05:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0111",
+    "channel": "#infra-ops",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T22:05:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0115",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T22:14:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0163",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T22:18:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0138",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T22:47:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0107",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T22:57:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0038",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T22:59:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0028",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T23:00:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0136",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T23:01:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0063",
+    "channel": "#eng-general",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T23:11:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0114",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T23:15:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0166",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-01T23:45:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0062",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T23:51:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0099",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T23:53:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0174",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T23:55:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0117",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T00:42:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0035",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T00:50:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0075",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T01:03:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0164",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T01:08:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0140",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T01:34:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0081",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T01:55:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0077",
+    "channel": "#infra-ops",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T02:04:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0160",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T02:08:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0156",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T02:18:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0126",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T02:27:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0079",
+    "channel": "#infra-ops",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T02:28:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0122",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T02:41:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0131",
+    "channel": "#release-214",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T02:45:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0132",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T02:56:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0120",
+    "channel": "#eng-general",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T02:58:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0008",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T03:00:00Z",
+    "text": "Blocked 6h awaiting DBA review on tenant migration PR #495 (084_tenants.sql) before backfill can run.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "unrelated"
+    ]
+  },
+  {
+    "id": "inc-slk-0121",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T03:12:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0175",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T03:21:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0152",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T03:34:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0018",
+    "channel": "#eng-general",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0083",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T04:01:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0153",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T04:06:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0064",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T04:26:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0130",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T04:29:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0144",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T04:30:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0155",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T04:46:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0009",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "Are we disabling EU checkout banner during INC-401? Need product/EM call before pushing hotfix PR #503.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "attention",
+      "unanswered"
+    ]
+  },
+  {
+    "id": "inc-slk-0014",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T05:07:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0091",
+    "channel": "#eng-general",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:16:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0065",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:20:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0074",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:26:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0149",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T05:28:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0102",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T05:31:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0137",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T05:42:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0145",
+    "channel": "#eng-general",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T05:52:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0034",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T06:02:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0019",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T06:04:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0039",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T06:07:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0060",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T06:08:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0013",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T06:11:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0162",
+    "channel": "#eng-general",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T06:17:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0053",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T06:26:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0082",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T06:39:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0154",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-datadog",
+    "user_name": "Datadog Bot",
+    "timestamp": "2026-12-02T06:39:00Z",
+    "text": "EU-West p99 latency alert still active (>2500ms).",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0076",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T06:43:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0001",
+    "channel": "#inc-prod-payments",
+    "user_id": "bot-pager",
+    "user_name": "PagerDuty Bot",
+    "timestamp": "2026-12-02T06:45:00Z",
+    "text": "SEV-1 TRIGGERED: Payments API v3 returning 502/504 errors (18% error rate) for EU-West customers after deploy v2.14.1.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident",
+      "sev1"
+    ]
+  },
+  {
+    "id": "inc-slk-0002",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T06:50:00Z",
+    "text": "Acked SEV-1. EU-West gateway pods are timing out on connection pool exhaustion. Ticket INC-401 opened.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident"
+    ]
+  },
+  {
+    "id": "inc-slk-0124",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T06:54:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0020",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0096",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T07:07:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0003",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T07:10:00Z",
+    "text": "Identified regression in v2.14.1 dual-write timeout. Preparing rollback PR #501 now; blocked on CI load-test runner.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident",
+      "blocker"
+    ]
+  },
+  {
+    "id": "inc-slk-0025",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T07:11:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0042",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T07:20:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0101",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T07:23:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0128",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T07:24:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0004",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T07:30:00Z",
+    "text": "Checkout 3DS redirects failing in EU — PAY-318 and checkout-v3 QA blocked until rollback PR #501 lands.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident",
+      "blocker"
+    ]
+  },
+  {
+    "id": "inc-slk-0110",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T07:30:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0159",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T07:38:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0005",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T07:45:00Z",
+    "text": "Billing reconciliation job paused to prevent duplicate charges during 502s. Blocked on INC-401 resolution.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident",
+      "blocker"
+    ]
+  },
+  {
+    "id": "inc-slk-0016",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T07:50:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0157",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T07:51:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0012",
+    "channel": "DM:Priya",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T08:00:00Z",
+    "text": "Holding all non-incident deploys per SEV-1 protocol.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "inc-slk-0040",
+    "channel": "#eng-general",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T08:03:00Z",
+    "text": "INC-401 priority updated to Blocker.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0006",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T08:05:00Z",
+    "text": "Release train v2.14.2 frozen. QA regression suite blocked on prod rollback PR #501.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "incident",
+      "blocker"
+    ]
+  },
+  {
+    "id": "inc-slk-0052",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T08:10:00Z",
+    "text": "Watching #inc-prod-payments, Auth service looks healthy.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0167",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T08:10:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0119",
+    "channel": "#inc-prod-payments",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T08:29:00Z",
+    "text": "Let me know if you need another pair of eyes on logs.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0010",
+    "channel": "DM:Priya",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T08:30:00Z",
+    "text": "Priya, rollback PR #501 is ready for emergency merge once CI finishes. Should I bypass 2-approver rule?",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm",
+      "attention"
+    ]
+  },
+  {
+    "id": "inc-slk-0108",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T08:33:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0133",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T08:34:00Z",
+    "text": "CI check `lint` passed on `hotfix/rollback-501`.",
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0068",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T08:38:00Z",
+    "text": "Standing by for frontend hotfix if needed.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "inc-slk-0011",
+    "channel": "DM:Priya",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T08:40:00Z",
+    "text": "EU-West error rate dropped to 9% after scaling pods, still need PR #501 to fully clear INC-401.",
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "inc-slk-0023",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T08:42:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "inc-slk-0080",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T08:48:00Z",
+    "text": "Anyone grab coffee? Long morning.",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  }
+]

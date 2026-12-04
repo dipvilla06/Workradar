@@ -1,0 +1,37 @@
+[
+  {
+    "message_id": "M001",
+    "timestamp": "2026-12-01 09:05",
+    "sender_id": "U003",
+    "project_id": "P003",
+    "message": "Still waiting for the authentication credentials from the vendor. Payment testing cannot proceed."
+  },
+  {
+    "message_id": "M002",
+    "timestamp": "2026-12-01 09:20",
+    "sender_id": "U007",
+    "project_id": "P002",
+    "message": "The Android release build failed again. I am checking the packaging logs."
+  },
+  {
+    "message_id": "M003",
+    "timestamp": "2026-12-01 10:10",
+    "sender_id": "U004",
+    "project_id": "P001",
+    "message": "Homepage design updates are complete and ready for review."
+  },
+  {
+    "message_id": "M004",
+    "timestamp": "2026-12-01 10:45",
+    "sender_id": "U005",
+    "project_id": "P004",
+    "message": "I found a mismatch between the weekly and monthly dashboard totals."
+  },
+  {
+    "message_id": "M005",
+    "timestamp": "2026-12-01 11:15",
+    "sender_id": "U001",
+    "project_id": "P003",
+    "message": "Please prioritize the vendor dependency and share an ETA before the afternoon check-in."
+  }
+]

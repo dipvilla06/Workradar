@@ -1,0 +1,56 @@
+{
+  "scenario": "mixed-day",
+  "as_of": "2026-12-02T09:00:00Z",
+  "expected_top_5": [
+    {
+      "rank": 1,
+      "title": "Acme Corp SSO Cutover Deadline",
+      "source": "email:mix-eml-001",
+      "reason": "Customer deadline sign-off due today by 3:00 PM"
+    },
+    {
+      "rank": 2,
+      "title": "SSO attribute mapper PR #520",
+      "source": "github:PR #520",
+      "reason": "Release-critical PR open 3 days with 0 reviews"
+    },
+    {
+      "rank": 3,
+      "title": "SSO SAML metadata validation PLAT-910",
+      "source": "jira:PLAT-910",
+      "reason": "Release-critical ticket due today"
+    }
+  ],
+  "expected_attention_items": [
+    {
+      "title": "Acme Corp SSO Cutover Deadline",
+      "source": "email:mix-eml-001",
+      "reason": "Customer deadline sign-off needed by 3:00 PM today"
+    },
+    {
+      "title": "SSO attribute mapper PR #520 (stale PR)",
+      "source": "github:PR #520",
+      "reason": "Open 3 days with 0 reviews ahead of release"
+    },
+    {
+      "title": "Unanswered DM from Elena Torres",
+      "source": "slack:mix-slk-0005",
+      "reason": "Asked Priya 6h ago about SSO dry-run report for 4pm sync"
+    }
+  ],
+  "expected_blocked_people": [
+    {
+      "person": "Marcus Vance",
+      "duration": "9h",
+      "type": "explicit",
+      "reason": "Blocked on Partner Ops to rotate billing sandbox webhook secret (PLAT-912)"
+    }
+  ],
+  "expected_noise_to_exclude": [
+    "Noah Kim's 'Staging log-archiver cron paused for 10-minute maintenance window' (system paused is NOT a blocker)",
+    "Liam Patel is NOT blocked on PR #522 (unreviewed PR with no downstream dependent is a stale-PR attention item, not a blocked author)",
+    "Duplicate Jira ticket PLAT-925 (Duplicate: Rotate billing sandbox webhook secret)",
+    "Bot messages, lunch/badminton chatter, and weekly digest emails"
+  ],
+  "status": "USED: corrected after results; excluded from the final accuracy claim"
+}

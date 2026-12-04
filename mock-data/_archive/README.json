@@ -1,0 +1,26 @@
+[
+  {
+    "Item": "WorkRadar Demo Dataset",
+    "Details": "Fictional synthetic data for product prototyping only."
+  },
+  {
+    "Item": "As-of date",
+    "Details": "2026-12-01"
+  },
+  {
+    "Item": "How to use",
+    "Details": "Import sheets as database seed data or use as reference for JSON fixtures."
+  },
+  {
+    "Item": "Relationships",
+    "Details": "Tasks.project_id -> Projects.project_id; Tasks.assignee_id -> Users.user_id; Blockers.task_id -> Tasks.task_id."
+  },
+  {
+    "Item": "Important",
+    "Details": "All people, projects, activity, commits and messages are fictional. No real integrations or real user data."
+  },
+  {
+    "Item": "Suggested demo",
+    "Details": "Use Sarah Johnson as manager and TechFlow Solutions as the demo organization."
+  }
+]

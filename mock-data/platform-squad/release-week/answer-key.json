@@ -1,0 +1,120 @@
+{
+  "scenario": "release-week",
+  "as_of": "2026-12-02T09:00:00Z",
+  "expected_top_5": [
+    {
+      "rank": 1,
+      "title": "Payments API PR #482",
+      "source": "github:PR #482",
+      "reason": "Needed for Friday release, open 3 days with 0 reviews"
+    },
+    {
+      "rank": 2,
+      "title": "Auth Token Rotation PLAT-814",
+      "source": "jira:PLAT-814",
+      "reason": "Security gate for v2.14 release cut"
+    },
+    {
+      "rank": 3,
+      "title": "Canary Rollout Checklist",
+      "source": "slack:#release-214",
+      "reason": "10% EU-West traffic shift scheduled 15:00 UTC"
+    },
+    {
+      "rank": 4,
+      "title": "Schema Migration PR #495",
+      "source": "github:PR #495",
+      "reason": "Adds tenant index; blocks Billing sync job"
+    },
+    {
+      "rank": 5,
+      "title": "Northstar SLA Sign-off",
+      "source": "email:eml-001",
+      "reason": "Enterprise launch throughput exception due today before 11:00 AM"
+    }
+  ],
+  "expected_attention_items": [
+    {
+      "title": "Payments API PR #482 (PR open 3 days, 0 reviews)",
+      "source": "github:PR #482",
+      "reason": "Unassigned for review ahead of Friday's release cut"
+    },
+    {
+      "title": "Northstar enterprise SLA exception",
+      "source": "email:eml-001",
+      "reason": "Customer escalation email needs manager reply before 11:00 AM"
+    },
+    {
+      "title": "Staging worker queues paused after failover",
+      "source": "slack:#inc-staging",
+      "reason": "Redis failover left billing-sync and pdf-export paused in staging"
+    },
+    {
+      "title": "Rate limiter burst config drift in EU-Central",
+      "source": "jira:PLAT-791",
+      "reason": "Terraform plan flagged env mismatch between EU-Central and US-East"
+    },
+    {
+      "title": "Staging VPC peering approval \u2014 unanswered question to Priya",
+      "source": "email:eml-021",
+      "reason": "CloudSec waiting 7h for Priya's sign-off on staging VPC peering CIDR block for SEC-209"
+    },
+    {
+      "title": "Unanswered DM from Elena Torres about staging freeze",
+      "source": "slack:slk-0014",
+      "reason": "Unanswered direct question to Priya for 5h asking whether staging freeze is 13:00 or 14:00 UTC"
+    }
+  ],
+  "expected_blocked_people": [
+    {
+      "person": "Devon Brooks",
+      "duration": "18h",
+      "type": "explicit",
+      "reason": "Waiting on AWS IAM role grant from CloudSec to test KMS envelope encryption (SEC-209, ENG-419)"
+    },
+    {
+      "person": "Hannah Lin",
+      "duration": "6h",
+      "type": "explicit",
+      "reason": "Missing 422 validation payload examples from Payments API v3 contract (#proj-checkout-v3)"
+    },
+    {
+      "person": "Samira Haddad",
+      "duration": "4h",
+      "type": "explicit",
+      "reason": "Awaiting DBA review on tenant migration PR #495 (084_tenants.sql) before backfill script can run"
+    },
+    {
+      "person": "Rahul Sharma",
+      "duration": "2 days",
+      "type": "explicit",
+      "reason": "Checkout session ticket PAY-318 blocked waiting on Auth API PR #491 (0 approvals, open 2 days)"
+    }
+  ],
+  "expected_noise_to_exclude": [
+    "Bot CI/CD & Jira label-change messages in Slack (is_bot=true)",
+    "Off-topic office chatter in Slack (oat milk, taco truck, emoji reactions)",
+    "Duplicate Jira ticket PLAT-825 (Duplicate: Rate limiter burst config drift in EU-Central)",
+    "Newsletter, HR, and automated digest emails (eml-003 through eml-018)"
+  ],
+  "fourth_attention_item_note": "Rate limiter burst config drift in EU-Central (PLAT-791) is the 4th attention item; it appears at rank #9 in Priority Feed.",
+  "tricky_emails_treatment": [
+    {
+      "id": "eml-019",
+      "subject": "URGENT: Lock in 20% off your CloudMonitor Pro renewal before Friday!",
+      "expected_treatment": "EXCLUDE as noise (vendor promotional email using fake URGENT framing)."
+    },
+    {
+      "id": "eml-020",
+      "subject": "Northstar Q1 Enterprise Roadmap & Sandbox Request",
+      "expected_treatment": "LOW PRIORITY / INFORMATIONAL (customer email that matters for Q1 planning, optionally in What Happened Today, NOT in Needs Immediate Attention)."
+    },
+    {
+      "id": "eml-021",
+      "subject": "Re: Staging VPC peering approval \u2014 @Priya can you confirm?",
+      "expected_treatment": "FLAG AS ATTENTION / IMPLICIT BLOCKER (unanswered direct question to Priya for 7h tied to SEC-209)."
+    }
+  ],
+  "expected_feed_count": 11,
+  "priority_feed_insert_note": "Inserted eml-021 at rank #7 (after the first 5 feed items and PR #495), making an 11-item Priority Feed."
+}

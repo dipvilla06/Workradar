@@ -1,0 +1,514 @@
+{
+  "scenario": "release-week",
+  "as_of": "2026-12-02T09:00:00Z",
+  "top_work": [
+    {
+      "id": "rw-tw-1",
+      "rank": 1,
+      "title": "Payments API PR #482",
+      "summary": "Needed for {{weekday:+2bd}} release, open 3 days.",
+      "source_label": "GitHub • PR #482",
+      "person": "Maya Chen",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "482"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0002"
+        }
+      ]
+    },
+    {
+      "id": "rw-tw-2",
+      "rank": 2,
+      "title": "Auth Token Rotation PLAT-814",
+      "summary": "Security gate for v2.14 release cut.",
+      "source_label": "Jira • PLAT-814",
+      "person": "Liam Patel",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-814"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0003"
+        }
+      ]
+    },
+    {
+      "id": "rw-tw-3",
+      "rank": 3,
+      "title": "Canary Rollout Checklist",
+      "summary": "10% EU-West traffic shift scheduled 15:00 UTC.",
+      "source_label": "Slack • #release-214",
+      "person": "Noah Kim",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0001"
+        }
+      ]
+    },
+    {
+      "id": "rw-tw-4",
+      "rank": 4,
+      "title": "Schema Migration PR #495",
+      "summary": "Adds tenant index; blocks Billing sync job.",
+      "source_label": "GitHub • PR #495",
+      "person": "Samira Haddad",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "495"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0008"
+        }
+      ]
+    },
+    {
+      "id": "rw-tw-5",
+      "rank": 5,
+      "title": "Northstar SLA Sign-off",
+      "summary": "Enterprise launch throughput exception due today.",
+      "source_label": "Email • Re: Northstar SLA",
+      "person": "David Park",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-001"
+        }
+      ]
+    }
+  ],
+  "needs_attention": [
+    {
+      "id": "rw-att-1",
+      "title": "PR open 3 days, 0 reviews",
+      "summary": "Payments API PR #482 is still unassigned for review ahead of {{weekday:+2bd}}'s release cut.",
+      "source_label": "GitHub • PR #482",
+      "person": "Maya Chen",
+      "age": "3 days",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "482"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0002"
+        }
+      ]
+    },
+    {
+      "id": "rw-att-2",
+      "title": "Customer escalation email",
+      "summary": "Northstar SLA exception needs engineering manager reply before 11:00 AM.",
+      "source_label": "Email • Re: Northstar SLA",
+      "person": "David Park",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-001"
+        }
+      ]
+    },
+    {
+      "id": "rw-att-3",
+      "title": "Staging queue paused",
+      "summary": "Redis failover left billing-sync and pdf-export worker queues paused in staging.",
+      "source_label": "Slack • #inc-staging",
+      "person": "Priya Nair",
+      "age": "22m",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0011"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0010"
+        }
+      ]
+    },
+    {
+      "id": "rw-att-4",
+      "title": "Rate limiter burst config drift in EU-Central",
+      "summary": "Terraform plan flagged env mismatch between EU-Central and US-East clusters.",
+      "source_label": "Jira • PLAT-791",
+      "person": "Maya Chen",
+      "age": "2 days",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-791"
+        }
+      ]
+    },
+    {
+      "id": "rw-att-5",
+      "title": "Staging VPC peering approval — unanswered question",
+      "summary": "CloudSec waiting 7h for Priya's sign-off on staging VPC peering CIDR block for SEC-209.",
+      "source_label": "Email • Re: Staging VPC peering",
+      "person": "Priya Nair",
+      "age": "7h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-021"
+        },
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        }
+      ]
+    }
+  ],
+  "blocked": [
+    {
+      "id": "rw-blk-1",
+      "person": "Devon Brooks",
+      "role": "Backend",
+      "duration": "18h",
+      "blocker": "Waiting on AWS IAM role grant from CloudSec to test KMS envelope encryption.",
+      "source_labels": [
+        "SEC-209",
+        "#ask-cloudsec"
+      ],
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        },
+        {
+          "type": "jira",
+          "id": "ENG-419"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0004"
+        }
+      ]
+    },
+    {
+      "id": "rw-blk-2",
+      "person": "Hannah Lin",
+      "role": "Frontend",
+      "duration": "6h",
+      "blocker": "Missing 422 validation payload examples from Payments API v3 contract.",
+      "source_labels": [
+        "#proj-checkout-v3"
+      ],
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0006"
+        }
+      ]
+    },
+    {
+      "id": "rw-blk-3",
+      "person": "Samira Haddad",
+      "role": "Data Infra",
+      "duration": "4h",
+      "blocker": "Awaiting DBA review on tenant migration PR #495 before backfill script can run.",
+      "source_labels": [
+        "PR #495"
+      ],
+      "evidence": [
+        {
+          "type": "github",
+          "id": "495"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0008"
+        }
+      ]
+    },
+    {
+      "id": "rw-blk-4",
+      "person": "Rahul Sharma",
+      "role": "Checkout",
+      "duration": "2 days",
+      "blocker": "Checkout session ticket PAY-318 blocked waiting on Auth API PR #491 (0 approvals).",
+      "source_labels": [
+        "PAY-318",
+        "PR #491",
+        "#proj-checkout"
+      ],
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PAY-318"
+        },
+        {
+          "type": "github",
+          "id": "491"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0009"
+        }
+      ]
+    }
+  ],
+  "what_happened": [
+    {
+      "id": "rw-wh-1",
+      "theme": "Release & Deployments",
+      "summary": "Webhook retry latency dropped 38% in EU-West and Billing idempotency keys passed prod verification.",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "479"
+        },
+        {
+          "type": "jira",
+          "id": "PLAT-802"
+        }
+      ]
+    },
+    {
+      "id": "rw-wh-2",
+      "theme": "Infrastructure & Reliability",
+      "summary": "Staging Postgres replica restored with zero drift; Redis failover completed in 4.2s.",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0012"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0010"
+        }
+      ]
+    },
+    {
+      "id": "rw-wh-3",
+      "theme": "Compliance & Planning",
+      "summary": "Q4 SOC2 Type II access logs archived at 100%; Q1 Platform Squad capacity split finalized.",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-002"
+        }
+      ]
+    }
+  ],
+  "priority_feed": [
+    {
+      "id": "rw-pf-1",
+      "rank": 1,
+      "title": "Payments API PR #482",
+      "status": "Needs attention",
+      "reason": "Needed for {{weekday:+2bd}} release cut; open 3 days with 0 reviewer assignments.",
+      "person": "Maya Chen",
+      "source": "PR #482",
+      "age": "3 days",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "482"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0002"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-2",
+      "rank": 2,
+      "title": "AWS IAM role grant for KMS encryption",
+      "status": "Blocked",
+      "reason": "CloudSec approval stalled 18h; blocks staging integration tests for ENG-419.",
+      "person": "Devon Brooks",
+      "source": "SEC-209",
+      "age": "18h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        },
+        {
+          "type": "jira",
+          "id": "ENG-419"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0004"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-3",
+      "rank": 3,
+      "title": "Northstar enterprise SLA exception",
+      "status": "Needs attention",
+      "reason": "VP of Engineering requested manager sign-off on webhook burst limits before 11:00 AM.",
+      "person": "David Park",
+      "source": "SLA Email",
+      "age": "1h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-001"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-4",
+      "rank": 4,
+      "title": "Checkout v3 error-code 422 contract",
+      "status": "Blocked",
+      "reason": "Frontend integration halted waiting on API team payload examples in #proj-checkout-v3.",
+      "person": "Hannah Lin",
+      "source": "#proj-checkout-v3",
+      "age": "6h",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0006"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-5",
+      "rank": 5,
+      "title": "Staging worker queues paused after failover",
+      "status": "Needs attention",
+      "reason": "Billing-sync and pdf-export queues require manual resume before QA regression runs.",
+      "person": "Priya Nair",
+      "source": "#inc-staging",
+      "age": "22m",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0011"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-6",
+      "rank": 6,
+      "title": "Tenant migration PR #495 awaiting DBA review",
+      "status": "Blocked",
+      "reason": "CODEOWNERS requires DBA sign-off on 084_tenants.sql before backfill script can run.",
+      "person": "Samira Haddad",
+      "source": "PR #495",
+      "age": "4h",
+      "evidence": [
+        {
+          "type": "github",
+          "id": "495"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0008"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-7",
+      "rank": 7,
+      "title": "Staging VPC peering approval for SEC-209",
+      "status": "Needs attention",
+      "reason": "Unanswered direct question from CloudSec to Priya for 7h.",
+      "person": "Priya Nair",
+      "source": "VPC Email",
+      "age": "7h",
+      "evidence": [
+        {
+          "type": "email",
+          "id": "eml-021"
+        },
+        {
+          "type": "jira",
+          "id": "SEC-209"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-8",
+      "rank": 8,
+      "title": "Auth API change blocking Rahul's checkout ticket",
+      "status": "Blocked",
+      "reason": "PAY-318 depends on PR #491 (/auth/verify tenant_scope claim), open 2 days with 0 approvals.",
+      "person": "Rahul Sharma",
+      "source": "PAY-318",
+      "age": "2 days",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PAY-318"
+        },
+        {
+          "type": "github",
+          "id": "491"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0009"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-9",
+      "rank": 9,
+      "title": "Auth Token Rotation PLAT-814",
+      "status": "On track",
+      "reason": "142 integration specs passing; ready for 14:00 release train after security ack.",
+      "person": "Liam Patel",
+      "source": "PLAT-814",
+      "age": "12h",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-814"
+        },
+        {
+          "type": "slack",
+          "id": "slk-0003"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-10",
+      "rank": 10,
+      "title": "Rate limiter burst config drift in EU-Central",
+      "status": "Needs attention",
+      "reason": "Terraform plan flagged env mismatch between EU-Central and US-East clusters.",
+      "person": "Maya Chen",
+      "source": "PLAT-791",
+      "age": "2 days",
+      "evidence": [
+        {
+          "type": "jira",
+          "id": "PLAT-791"
+        }
+      ]
+    },
+    {
+      "id": "rw-pf-11",
+      "rank": 11,
+      "title": "Canary rollout 10% EU-West checklist",
+      "status": "On track",
+      "reason": "Traffic shift scheduled 15:00 UTC; rollback thresholds verified by SRE.",
+      "person": "Noah Kim",
+      "source": "#release-214",
+      "age": "2h",
+      "evidence": [
+        {
+          "type": "slack",
+          "id": "slk-0001"
+        }
+      ]
+    }
+  ]
+}

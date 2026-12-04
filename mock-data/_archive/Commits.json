@@ -1,0 +1,98 @@
+[
+  {
+    "commit_id": "G001",
+    "project_id": "P003",
+    "author_id": "U010",
+    "timestamp": "2026-11-30 11:00",
+    "commit_message": "Add responsive navigation component",
+    "branch": "feature/responsive-nav"
+  },
+  {
+    "commit_id": "G002",
+    "project_id": "P001",
+    "author_id": "U002",
+    "timestamp": "2026-11-29 05:00",
+    "commit_message": "Fix analytics API aggregation",
+    "branch": "fix/analytics-aggregation"
+  },
+  {
+    "commit_id": "G003",
+    "project_id": "P002",
+    "author_id": "U006",
+    "timestamp": "2026-11-30 18:00",
+    "commit_message": "Update payment webhook handler",
+    "branch": "feature/payment-webhook"
+  },
+  {
+    "commit_id": "G004",
+    "project_id": "P002",
+    "author_id": "U002",
+    "timestamp": "2026-11-29 23:00",
+    "commit_message": "Improve login error handling",
+    "branch": "bugfix/android-login"
+  },
+  {
+    "commit_id": "G005",
+    "project_id": "P003",
+    "author_id": "U009",
+    "timestamp": "2026-11-29 07:00",
+    "commit_message": "Add date range filter",
+    "branch": "feature/date-filter"
+  },
+  {
+    "commit_id": "G006",
+    "project_id": "P003",
+    "author_id": "U003",
+    "timestamp": "2026-11-30 00:00",
+    "commit_message": "Optimize chart rendering",
+    "branch": "perf/chart-rendering"
+  },
+  {
+    "commit_id": "G007",
+    "project_id": "P003",
+    "author_id": "U003",
+    "timestamp": "2026-11-29 05:00",
+    "commit_message": "Update profile screen layout",
+    "branch": "feature/profile-screen"
+  },
+  {
+    "commit_id": "G008",
+    "project_id": "P003",
+    "author_id": "U002",
+    "timestamp": "2026-11-29 09:00",
+    "commit_message": "Add payment retry tests",
+    "branch": "test/payment-retry"
+  },
+  {
+    "commit_id": "G009",
+    "project_id": "P002",
+    "author_id": "U010",
+    "timestamp": "2026-11-29 01:00",
+    "commit_message": "Fix tablet breakpoint",
+    "branch": "fix/tablet-layout"
+  },
+  {
+    "commit_id": "G010",
+    "project_id": "P002",
+    "author_id": "U003",
+    "timestamp": "2026-11-29 18:00",
+    "commit_message": "Refactor token validation",
+    "branch": "refactor/token-validation"
+  },
+  {
+    "commit_id": "G011",
+    "project_id": "P004",
+    "author_id": "U006",
+    "timestamp": "2026-11-29 07:00",
+    "commit_message": "Add dashboard loading skeleton",
+    "branch": "feature/loading-skeleton"
+  },
+  {
+    "commit_id": "G012",
+    "project_id": "P002",
+    "author_id": "U006",
+    "timestamp": "2026-11-30 20:00",
+    "commit_message": "Update offline sync tests",
+    "branch": "test/offline-sync"
+  }
+]

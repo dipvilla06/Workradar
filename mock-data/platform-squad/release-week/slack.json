@@ -1,0 +1,2401 @@
+[
+  {
+    "id": "slk-0091",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T04:05:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0095",
+    "channel": "#release-214",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T04:05:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0086",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T04:34:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0145",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-11-30T05:01:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0101",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T05:10:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0054",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T05:17:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0066",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T06:01:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0059",
+    "channel": "#inc-staging",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T06:19:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0146",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T08:09:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0050",
+    "channel": "#inc-staging",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T08:23:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0049",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T08:25:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0106",
+    "channel": "#inc-staging",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T08:40:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0162",
+    "channel": "#inc-staging",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T09:13:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0030",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T09:31:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0023",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T10:19:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0046",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T10:40:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0075",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T10:41:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0026",
+    "channel": "#release-214",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T11:33:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0058",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:04:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0110",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:05:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0154",
+    "channel": "#inc-staging",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T12:07:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0019",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T12:13:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0089",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T12:19:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0130",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T12:20:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0043",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T12:40:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0164",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T13:02:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0103",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T13:15:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0117",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T13:19:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0169",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-11-30T13:36:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0038",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T13:43:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0034",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T13:46:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0126",
+    "channel": "#inc-staging",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T13:54:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0141",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T13:54:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0076",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T14:37:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0039",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-11-30T14:56:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0042",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T15:16:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0032",
+    "channel": "#inc-staging",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T15:21:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0064",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T15:28:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0132",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T15:33:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0124",
+    "channel": "#inc-staging",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T16:09:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0009",
+    "channel": "#proj-checkout",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T16:15:00Z",
+    "text": "Still waiting on PR #491 to land in staging—checkout token validation fails with 401 until the new tenant_scope claim is returned by /auth/verify.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "item-details",
+      "pay-318",
+      "pr-491"
+    ]
+  },
+  {
+    "id": "slk-0170",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T16:24:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0157",
+    "channel": "#release-214",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T17:33:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0067",
+    "channel": "#inc-staging",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T17:40:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0022",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-11-30T17:59:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0105",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T18:13:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0112",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T18:22:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0107",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-11-30T18:30:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0020",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-11-30T18:33:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0156",
+    "channel": "#proj-checkout",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T18:44:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0114",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T19:27:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0085",
+    "channel": "#infra-ops",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T19:30:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0135",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-11-30T20:15:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0079",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T20:46:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0138",
+    "channel": "#proj-checkout",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-11-30T20:51:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0168",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T20:52:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0084",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-11-30T21:52:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0137",
+    "channel": "#release-214",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T21:58:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0062",
+    "channel": "#infra-ops",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T23:12:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0052",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-11-30T23:29:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0166",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-11-30T23:41:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0047",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T00:35:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0131",
+    "channel": "#proj-checkout",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T00:44:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0119",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T02:21:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0056",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T02:27:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0094",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T02:45:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0123",
+    "channel": "#proj-checkout",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T03:07:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0077",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T03:53:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0102",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T04:16:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0158",
+    "channel": "#proj-checkout",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T04:22:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0088",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T04:34:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0074",
+    "channel": "#inc-staging",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T04:47:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0142",
+    "channel": "#proj-checkout",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T05:21:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0098",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T05:29:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0024",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T05:46:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0144",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T05:59:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0099",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T06:03:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0051",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T06:37:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0159",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T07:03:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0148",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T07:05:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0031",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T07:55:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0100",
+    "channel": "#release-214",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T08:00:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0153",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T09:19:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0029",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T09:22:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0140",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T09:47:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0152",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T10:43:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0082",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-01T10:56:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0118",
+    "channel": "#proj-checkout",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T11:01:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0165",
+    "channel": "#proj-checkout",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T11:18:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0167",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T11:35:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0150",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T12:08:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0060",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T13:33:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0025",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T14:09:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0083",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T14:18:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0036",
+    "channel": "#release-214",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T14:31:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0045",
+    "channel": "#proj-checkout",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-01T14:56:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0004",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T15:00:00Z",
+    "text": "Blocked on AWS IAM role grant from CloudSec to test KMS envelope encryption for SEC-209 / ENG-419. Any ETA on the staging role?",
+    "thread_ts": "2026-12-01T15:00:00Z",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker",
+      "sec-209"
+    ]
+  },
+  {
+    "id": "slk-0007",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T15:00:00Z",
+    "text": "{{weekday:+2bd}} cutover runbook & rollback steps: We'll keep 10% canary traffic for 4 hours during the payments migration window before full cutover.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "search-match",
+      "payments-migration"
+    ]
+  },
+  {
+    "id": "slk-0134",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T15:50:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0121",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T15:52:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0160",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T15:58:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0143",
+    "channel": "#infra-ops",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T16:05:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0122",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T16:37:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0116",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T16:44:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0069",
+    "channel": "#proj-checkout",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T16:57:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0035",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T17:05:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0149",
+    "channel": "#release-214",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T17:48:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0018",
+    "channel": "#proj-checkout",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T17:52:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0129",
+    "channel": "#proj-checkout",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T18:15:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0115",
+    "channel": "#proj-checkout",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T18:18:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0002",
+    "channel": "#release-214",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T19:00:00Z",
+    "text": "Payments API PR #482 is still open for 3 days with 0 reviewer assignments. We need it merged before {{weekday:+2bd}}'s v2.14 release cut.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "attention",
+      "pr-482"
+    ]
+  },
+  {
+    "id": "slk-0033",
+    "channel": "#proj-checkout",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-01T19:15:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0163",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T19:37:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0104",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T19:42:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0092",
+    "channel": "#release-214",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T19:48:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0109",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-01T20:56:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0003",
+    "channel": "#release-214",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:00:00Z",
+    "text": "PLAT-814 Auth Token Rotation: 142 integration specs passing; ready for 14:00 release train after security ack.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "top-work",
+      "plat-814"
+    ]
+  },
+  {
+    "id": "slk-0147",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T21:10:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0040",
+    "channel": "#inc-staging",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-01T21:26:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0041",
+    "channel": "#infra-ops",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T21:31:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0037",
+    "channel": "#infra-ops",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-01T21:37:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0073",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T21:44:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0108",
+    "channel": "#inc-staging",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T21:57:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0065",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-01T22:37:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0128",
+    "channel": "#release-214",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-01T22:43:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0048",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T22:44:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0027",
+    "channel": "#proj-checkout",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-01T22:47:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0072",
+    "channel": "#inc-staging",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-01T23:18:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0093",
+    "channel": "#inc-staging",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-01T23:33:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0068",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T00:01:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0111",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T00:04:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0127",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T00:04:00Z",
+    "text": "Anyone joining the lunch run to the taco truck at 12:30?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0053",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T00:51:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0063",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T01:05:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0087",
+    "channel": "#proj-checkout-v3",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T01:18:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0016",
+    "channel": "DM:Priya",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T02:00:00Z",
+    "text": "Billing idempotency verification passed in prod! No issues found.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "slk-0097",
+    "channel": "#inc-staging",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T02:01:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0113",
+    "channel": "#release-214",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T02:34:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0028",
+    "channel": "#proj-checkout",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T02:36:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0021",
+    "channel": "#release-214",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T02:47:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0070",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T02:55:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0006",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T03:00:00Z",
+    "text": "Blocked on frontend integration: missing 422 validation payload examples from Payments API v3 contract. Can someone share the schema?",
+    "thread_ts": "2026-12-02T03:00:00Z",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker",
+      "checkout-v3"
+    ]
+  },
+  {
+    "id": "slk-0071",
+    "channel": "#infra-ops",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T03:12:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0120",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T03:26:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0055",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T03:36:00Z",
+    "text": "👍",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0078",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T03:39:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0013",
+    "channel": "#release-214",
+    "user_id": "u-marcus",
+    "user_name": "Marcus Vance",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "text": "Webhook retry latency dropped 38% in EU-West (PR #479) and Billing idempotency keys passed prod verification (PLAT-802).",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "what-happened",
+      "release"
+    ]
+  },
+  {
+    "id": "slk-0014",
+    "channel": "DM:Priya",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T04:00:00Z",
+    "text": "Hey Priya, are we freezing staging deployments at 13:00 UTC or 14:00 UTC for QA regression?",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm",
+      "unanswered-question"
+    ]
+  },
+  {
+    "id": "slk-0096",
+    "channel": "#inc-staging",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T04:19:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0090",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T04:35:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0081",
+    "channel": "#infra-ops",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T04:46:00Z",
+    "text": "Dropped a quick note in the standup thread.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0005",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-devon",
+    "user_name": "Devon Brooks",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "Gentle bump — still blocked 18h waiting on the IAM role grant so staging integration tests for ENG-419 can run.",
+    "thread_ts": "2026-12-01T15:00:00Z",
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "sec-209"
+    ]
+  },
+  {
+    "id": "slk-0008",
+    "channel": "#release-214",
+    "user_id": "u-samira",
+    "user_name": "Samira Haddad",
+    "timestamp": "2026-12-02T05:00:00Z",
+    "text": "Blocked awaiting DBA review on tenant migration PR #495 (084_tenants.sql) before the backfill script can run.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "blocker",
+      "explicit-blocker",
+      "pr-495"
+    ]
+  },
+  {
+    "id": "slk-0044",
+    "channel": "#release-214",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T05:09:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0139",
+    "channel": "#ask-cloudsec",
+    "user_id": "bot-ci",
+    "user_name": "Buildkite Bot",
+    "timestamp": "2026-12-02T05:41:00Z",
+    "text": "Nightly staging deploy #1942 succeeded in 3m 12s.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0012",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T06:00:00Z",
+    "text": "Staging Postgres replica restored with zero drift; Redis failover completed in 4.2s.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "what-happened",
+      "infra"
+    ]
+  },
+  {
+    "id": "slk-0017",
+    "channel": "#infra-ops",
+    "user_id": "bot-jira",
+    "user_name": "Jira Bot",
+    "timestamp": "2026-12-02T06:13:00Z",
+    "text": "PLAT-780 label updated to `sprint-48` by automation.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0151",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T06:18:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0155",
+    "channel": "#inc-staging",
+    "user_id": "u-liam",
+    "user_name": "Liam Patel",
+    "timestamp": "2026-12-02T06:53:00Z",
+    "text": "Sounds good, count me in!",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0001",
+    "channel": "#release-214",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Canary rollout 10% EU-West checklist complete. Traffic shift scheduled 15:00 UTC today; rollback thresholds verified by SRE.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "top-work",
+      "canary"
+    ]
+  },
+  {
+    "id": "slk-0015",
+    "channel": "DM:Priya",
+    "user_id": "u-maya",
+    "user_name": "Maya Chen",
+    "timestamp": "2026-12-02T07:00:00Z",
+    "text": "Heads up: I pinged #release-214 about PR #482 needing a reviewer, still 0 takers.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": true,
+    "tags": [
+      "dm"
+    ]
+  },
+  {
+    "id": "slk-0061",
+    "channel": "#proj-checkout-v3",
+    "user_id": "u-rahul",
+    "user_name": "Rahul Sharma",
+    "timestamp": "2026-12-02T07:14:00Z",
+    "text": "Thanks! Looking at it now.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0057",
+    "channel": "#proj-checkout",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T07:17:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0125",
+    "channel": "#infra-ops",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T07:18:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0161",
+    "channel": "#infra-ops",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T07:27:00Z",
+    "text": "Updated Terraform docs link in Notion.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0133",
+    "channel": "#proj-checkout",
+    "user_id": "bot-github",
+    "user_name": "GitHub Bot",
+    "timestamp": "2026-12-02T07:39:00Z",
+    "text": "CI check `unit-tests` passed on branch `main`.",
+    "thread_ts": null,
+    "is_bot": true,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0136",
+    "channel": "#ask-cloudsec",
+    "user_id": "u-hannah",
+    "user_name": "Hannah Lin",
+    "timestamp": "2026-12-02T07:53:00Z",
+    "text": "React 19 upgrade notes look clean, will review next sprint.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "chatter"
+    ]
+  },
+  {
+    "id": "slk-0080",
+    "channel": "#inc-staging",
+    "user_id": "u-elena",
+    "user_name": "Elena Torres",
+    "timestamp": "2026-12-02T07:56:00Z",
+    "text": "Coffee machine on 3rd floor is out of oat milk again.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "noise"
+    ]
+  },
+  {
+    "id": "slk-0010",
+    "channel": "#inc-staging",
+    "user_id": "u-noah",
+    "user_name": "Noah Kim",
+    "timestamp": "2026-12-02T08:25:00Z",
+    "text": "Redis failover in staging completed in 4.2s, but billing-sync and pdf-export background worker queues are paused.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "attention",
+      "inc-staging"
+    ]
+  },
+  {
+    "id": "slk-0011",
+    "channel": "#inc-staging",
+    "user_id": "u-priya",
+    "user_name": "Priya Nair",
+    "timestamp": "2026-12-02T08:38:00Z",
+    "text": "Billing-sync and pdf-export queues require manual resume before QA regression runs. @elena @noah please confirm once resumed.",
+    "thread_ts": null,
+    "is_bot": false,
+    "is_dm": false,
+    "tags": [
+      "attention",
+      "inc-staging"
+    ]
+  }
+]

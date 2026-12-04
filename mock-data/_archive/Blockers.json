@@ -1,0 +1,38 @@
+[
+  {
+    "blocker_id": "B001",
+    "task_id": "T017",
+    "owner_id": "U003",
+    "reason": "Waiting for vendor authentication credentials",
+    "severity": "Critical",
+    "since": "2026-11-30",
+    "next_action": "Escalate to vendor and request credentials"
+  },
+  {
+    "blocker_id": "B002",
+    "task_id": "T010",
+    "owner_id": "U006",
+    "reason": "Latest Android build unavailable",
+    "severity": "High",
+    "since": "2026-12-01",
+    "next_action": "Coordinate with DevOps for a new build"
+  },
+  {
+    "blocker_id": "B003",
+    "task_id": "T008",
+    "owner_id": "U012",
+    "reason": "Awaiting stakeholder approval",
+    "severity": "Medium",
+    "since": "2026-11-29",
+    "next_action": "Follow up with product stakeholder"
+  },
+  {
+    "blocker_id": "B004",
+    "task_id": "T024",
+    "owner_id": "U001",
+    "reason": "Vendor confirmation pending",
+    "severity": "Critical",
+    "since": "2026-11-30",
+    "next_action": "Escalate vendor request"
+  }
+]

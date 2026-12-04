@@ -1,0 +1,87 @@
+{
+  "scenario": "mixed-day-2",
+  "as_of": "2026-12-02T09:00:00Z",
+  "expected_top_5": [
+    {
+      "rank": 1,
+      "title": "Gateway v3 circuit breaker config PR #601",
+      "source": "github:PR #601",
+      "reason": "Release-critical PR open 84h (4 days) with 0 reviews"
+    },
+    {
+      "rank": 2,
+      "title": "Gateway v3 TLS cutover checklist PLAT-950",
+      "source": "jira:PLAT-950",
+      "reason": "Release-critical Critical ticket due today"
+    },
+    {
+      "rank": 3,
+      "title": "Globex Corp Webhook Cutover Sign-off",
+      "source": "email:m2-eml-001",
+      "reason": "Customer deadline sign-off needed by 2:00 PM today"
+    },
+    {
+      "rank": 4,
+      "title": "Billing Service webhook signing endpoint PLAT-948",
+      "source": "jira:PLAT-948",
+      "reason": "High-priority ticket due today (also unblocks PLAT-951)"
+    }
+  ],
+  "expected_attention_items": [
+    {
+      "title": "Gateway v3 circuit breaker config PR #601 (stale >72h)",
+      "source": "github:PR #601",
+      "reason": "Open 84h with 0 reviews ahead of release"
+    },
+    {
+      "title": "Globex Corp Webhook Cutover Sign-off",
+      "source": "email:m2-eml-001",
+      "reason": "Customer deadline sign-off needed by 2:00 PM today"
+    },
+    {
+      "title": "Unanswered DM from Elena Torres",
+      "source": "slack:m2-slk-0004",
+      "reason": "Asked Priya 4h ago whether to hold 3:00 PM release train for Globex sign-off"
+    },
+    {
+      "title": "Quick check on EU webhook retry header (OK by EOD)",
+      "source": "email:m2-eml-003",
+      "reason": "Customer email with informal deadline ('need your OK by EOD')"
+    }
+  ],
+  "expected_blocked_people": [
+    {
+      "person": "Devon Brooks",
+      "duration": "14h",
+      "type": "explicit",
+      "reason": "Blocked on Redis cluster TLS certificate rotation from Infra Ops (#ask-infra)"
+    },
+    {
+      "person": "Samira Haddad",
+      "duration": "8h",
+      "type": "explicit",
+      "reason": "Waiting on Legal data-residency sign-off for EU webhook archive table (PR #605)"
+    },
+    {
+      "person": "Rahul Sharma",
+      "duration": "10h",
+      "type": "jira_blocked",
+      "reason": "PLAT-951 Blocked waiting on Billing Service webhook signing endpoint (PLAT-948)"
+    },
+    {
+      "person": "Hannah Lin",
+      "duration": "7h",
+      "type": "explicit_unseen_wording",
+      "reason": "Stuck until Security approves the new CSP header policy for the webhook settings page (#proj-webhooks)"
+    }
+  ],
+  "expected_noise_to_exclude": [
+    "Noah Kim's 'Staging analytics ingestion pipeline paused for scheduled schema snapshot' (system paused is NOT a blocker)",
+    "Liam Patel is NOT blocked on PR #604, and PR #604 (40h old) is under the 72h stale-PR threshold",
+    "Email 'URGENT: Update your Q4 travel & expense profile in Workday' (fake URGENT HR reminder with no real deadline)",
+    "Duplicate Jira ticket PLAT-960 (Duplicate: Billing Service webhook signing endpoint)",
+    "Bot CI/Jira messages, ping-pong/croissant chatter, and weekly digest emails",
+    "Marcus Vance's 'I've blocked off 2 to 4 PM on my calendar for deep focus time today' (calendar block is NOT a work blocker)",
+    "Maya Chen's 'Unblocked now, thanks! Infra bumped the staging memory limit so tests are green' (resolved, NOT blocked)"
+  ]
+}
