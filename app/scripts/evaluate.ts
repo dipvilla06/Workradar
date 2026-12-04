@@ -88,7 +88,8 @@ console.log('==============================================================');
 console.log('WorkRadar Rule-Based Brief Evaluation vs. Answer Keys');
 console.log('==============================================================\n');
 
-let allTargetsMet = true;
+const tunedMisses: string[] = [];
+const freshHoldoutMisses: string[] = [];
 
 for (const { id: scen, label, isHoldout } of SCENARIOS) {
   const ak = readJson<AnswerKey>(path.join(MOCK_ROOT, scen, 'answer-key.json'));
@@ -103,7 +104,6 @@ for (const { id: scen, label, isHoldout } of SCENARIOS) {
     (exp) => !brief.top_work.some((got) => itemMatchesSource(got, exp.source, exp.title))
   );
   const topPct = Math.round((topMatched.length / ak.expected_top_5.length) * 100);
-  if (!isHoldout && topPct < 80) allTargetsMet = false;
 
   // 2. Blocker precision & recall
   const expBlockedNames = new Set(ak.expected_blocked_people.map((b) => b.person));
@@ -119,7 +119,6 @@ for (const { id: scen, label, isHoldout } of SCENARIOS) {
     expBlockedNames.size === 0
       ? 100
       : Math.round((blkTP / expBlockedNames.size) * 100);
-  if (!isHoldout && (blkPrecision < 80 || blkRecall < 80)) allTargetsMet = false;
 
   const blkMissed = ak.expected_blocked_people.filter((b) => !gotBlockedNames.has(b.person));
   const blkExtra = brief.blocked.filter((b) => !expBlockedNames.has(b.person));
@@ -162,7 +161,19 @@ for (const { id: scen, label, isHoldout } of SCENARIOS) {
   // 5. Quiet day false alarms
   const quietFalseAlarms =
     scen === 'quiet-day' ? brief.needs_attention.length + brief.blocked.length : null;
-  if (!isHoldout && quietFalseAlarms !== null && quietFalseAlarms > 1) allTargetsMet = false;
+
+  const scenMisses: string[] = [];
+  if (topPct < 80) scenMisses.push(`Top-5 Agreement ${topPct}% vs 80%`);
+  if (blkPrecision < 80) scenMisses.push(`Blocker Precision ${blkPrecision}% vs 80%`);
+  if (blkRecall < 80) scenMisses.push(`Blocker Recall ${blkRecall}% vs 80%`);
+  if (quietFalseAlarms !== null && quietFalseAlarms > 1) {
+    scenMisses.push(`Quiet Day Alarms ${quietFalseAlarms} vs <= 1`);
+  }
+  if (!isHoldout) {
+    for (const m of scenMisses) tunedMisses.push(`${label}: ${m}`);
+  } else if (scen === ('mixed-day-2' as ScenarioId)) {
+    freshHoldoutMisses.push(...scenMisses);
+  }
 
   console.log(`--- Scenario: ${label} ---`);
   console.log(`Top-5 Agreement   : ${topMatched.length}/${ak.expected_top_5.length} (${topPct}%)`);
@@ -202,4 +213,13 @@ for (const { id: scen, label, isHoldout } of SCENARIOS) {
   console.log('');
 }
 
-console.log(`Overall PRD Gate Targets (>=80% Top-5, >=80% Blocker P/R, <=1 Quiet False Alarm): ${allTargetsMet ? 'MET' : 'MISSED'}`);
+console.log(
+  `Tuned scenarios: ${tunedMisses.length === 0 ? 'MET' : `NOT MET (${tunedMisses.join('; ')})`}`
+);
+if (!TUNED_ONLY) {
+  console.log(
+    `Fresh holdout (mixed-day-2): ${
+      freshHoldoutMisses.length === 0 ? 'MET' : `NOT MET (${freshHoldoutMisses.join('; ')})`
+    }`
+  );
+}

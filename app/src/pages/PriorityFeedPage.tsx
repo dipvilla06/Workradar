@@ -1,11 +1,25 @@
 import React, { useEffect, useMemo, useState } from 'react';
 import { useSearchParams } from 'react-router-dom';
 import { useScenario } from '../context/ScenarioContext';
-import { inferSourceKind, ItemCard, type SourceKind } from '../components/SharedUI';
+import { canonicalKey } from '../context/triageStore';
+import { inferSourceKind, ItemCard, type ItemStatus, type SourceKind } from '../components/SharedUI';
 import { EmptyState } from '../components/StateViews';
+import type { EvidenceRef } from '../data/types';
 
-type StatusFilter = 'all' | 'attention' | 'blocked';
+type StatusFilter = 'all' | 'attention' | 'blocked' | 'done' | 'snoozed';
 type SortMode = 'rank' | 'newest' | 'oldest';
+
+interface FeedRow {
+  id: string;
+  rank: number;
+  title: string;
+  status: ItemStatus;
+  reason: string;
+  person: string;
+  source: string;
+  age: string;
+  evidence: EvidenceRef[];
+}
 
 function ageToMinutes(age: string): number {
   const lower = age.toLowerCase().trim();
@@ -17,13 +31,25 @@ function ageToMinutes(age: string): number {
   return num;
 }
 
+const VALID_STATUS_FILTERS: StatusFilter[] = ['all', 'attention', 'blocked', 'done', 'snoozed'];
+
 export const PriorityFeedPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { brief, rawData, isItemDismissed, scenario, setScenario } = useScenario();
+  const {
+    brief,
+    rawData,
+    isItemActive,
+    isItemDismissed,
+    isItemDone,
+    isItemSnoozed,
+    getSnoozedUntil,
+    scenario,
+    setScenario,
+  } = useScenario();
 
   const initialStatus = (searchParams.get('status') as StatusFilter | null) ?? 'all';
   const [statusFilter, setStatusFilter] = useState<StatusFilter>(
-    ['all', 'attention', 'blocked'].includes(initialStatus) ? initialStatus : 'all'
+    VALID_STATUS_FILTERS.includes(initialStatus) ? initialStatus : 'all'
   );
   const [personFilter, setPersonFilter] = useState<string>('all');
   const [sourceFilter, setSourceFilter] = useState<'all' | SourceKind>('all');
@@ -32,8 +58,8 @@ export const PriorityFeedPage: React.FC = () => {
   const [sortMode, setSortMode] = useState<SortMode>('rank');
 
   useEffect(() => {
-    const param = searchParams.get('status');
-    if (param === 'attention' || param === 'blocked') {
+    const param = searchParams.get('status') as StatusFilter | null;
+    if (param && VALID_STATUS_FILTERS.includes(param)) {
       setStatusFilter(param);
     } else if (!param) {
       setStatusFilter('all');
@@ -46,13 +72,112 @@ export const PriorityFeedPage: React.FC = () => {
     return Array.from(new Set([...fromTeam, ...fromFeed]));
   }, [rawData.team, brief.priority_feed]);
 
-  const activeFeed = useMemo(
-    () => brief.priority_feed.filter((item) => !isItemDismissed(item.id, item.evidence)),
-    [brief.priority_feed, isItemDismissed]
-  );
+  // Combine priority_feed with any non-feed brief items (e.g. from Dashboard) so Done/Snoozed views never lose items
+  const allTrackableItems = useMemo<FeedRow[]>(() => {
+    const seenKeys = new Set<string>();
+    const rows: FeedRow[] = [];
+
+    for (const item of brief.priority_feed) {
+      seenKeys.add(canonicalKey(item.id, item.evidence));
+      rows.push(item);
+    }
+
+    let extraRank = rows.length + 1;
+    for (const att of brief.needs_attention) {
+      const k = canonicalKey(att.id, att.evidence);
+      if (seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      rows.push({
+        id: att.id,
+        rank: extraRank++,
+        title: att.title,
+        status: 'Needs attention',
+        reason: att.summary,
+        person: att.person,
+        source: att.source_label,
+        age: att.age,
+        evidence: att.evidence,
+      });
+    }
+
+    for (const tw of brief.top_work) {
+      const k = canonicalKey(tw.id, tw.evidence);
+      if (seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      rows.push({
+        id: tw.id,
+        rank: extraRank++,
+        title: tw.title,
+        status: 'On track',
+        reason: tw.summary,
+        person: tw.person,
+        source: tw.source_label,
+        age: 'Today',
+        evidence: tw.evidence,
+      });
+    }
+
+    for (const blk of brief.blocked) {
+      const k = canonicalKey(blk.id, blk.evidence);
+      if (seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      rows.push({
+        id: blk.id,
+        rank: extraRank++,
+        title: `${blk.person} — Blocked`,
+        status: 'Blocked',
+        reason: blk.blocker,
+        person: blk.person,
+        source: blk.source_labels[0] ?? 'Slack',
+        age: blk.duration,
+        evidence: blk.evidence,
+      });
+    }
+
+    for (const wh of brief.what_happened) {
+      const k = canonicalKey(wh.id, wh.evidence);
+      if (seenKeys.has(k)) continue;
+      seenKeys.add(k);
+      rows.push({
+        id: wh.id,
+        rank: extraRank++,
+        title: wh.theme,
+        status: 'On track',
+        reason: wh.summary,
+        person: 'Platform Squad',
+        source: wh.evidence[0]?.type === 'github' ? `PR #${wh.evidence[0].id}` : wh.evidence[0]?.id ?? 'Slack',
+        age: 'Today',
+        evidence: wh.evidence,
+      });
+    }
+
+    return rows;
+  }, [brief]);
+
+  const statusScopedFeed = useMemo(() => {
+    if (statusFilter === 'done') {
+      return allTrackableItems.filter(
+        (item) => !isItemDismissed(item.id, item.evidence) && isItemDone(item.id, item.evidence)
+      );
+    }
+    if (statusFilter === 'snoozed') {
+      return allTrackableItems.filter(
+        (item) => !isItemDismissed(item.id, item.evidence) && isItemSnoozed(item.id, item.evidence)
+      );
+    }
+    return brief.priority_feed.filter((item) => isItemActive(item.id, item.evidence));
+  }, [
+    statusFilter,
+    allTrackableItems,
+    brief.priority_feed,
+    isItemActive,
+    isItemDismissed,
+    isItemDone,
+    isItemSnoozed,
+  ]);
 
   const filteredAndSorted = useMemo(() => {
-    const filtered = activeFeed.filter((item) => {
+    const filtered = statusScopedFeed.filter((item) => {
       if (statusFilter === 'attention' && item.status !== 'Needs attention') return false;
       if (statusFilter === 'blocked' && item.status !== 'Blocked') return false;
       if (personFilter !== 'all' && item.person !== personFilter) return false;
@@ -65,7 +190,7 @@ export const PriorityFeedPage: React.FC = () => {
       if (sortMode === 'newest') return ageToMinutes(a.age) - ageToMinutes(b.age);
       return ageToMinutes(b.age) - ageToMinutes(a.age);
     });
-  }, [activeFeed, statusFilter, personFilter, sourceFilter, sortMode]);
+  }, [statusScopedFeed, statusFilter, personFilter, sourceFilter, sortMode]);
 
   const hasActiveFilters =
     statusFilter !== 'all' || personFilter !== 'all' || sourceFilter !== 'all';
@@ -88,6 +213,9 @@ export const PriorityFeedPage: React.FC = () => {
     }
   };
 
+  const cardMode =
+    statusFilter === 'done' ? 'done' : statusFilter === 'snoozed' ? 'snoozed' : 'active';
+
   return (
     <div className="flex flex-col gap-5">
       {/* Header & Controls */}
@@ -101,39 +229,28 @@ export const PriorityFeedPage: React.FC = () => {
 
         <div className="flex flex-wrap items-center justify-between gap-3">
           <div className="flex flex-wrap items-center gap-2">
-            <button
-              type="button"
-              onClick={() => selectStatus('all')}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors duration-150 cursor-pointer ${
-                statusFilter === 'all'
-                  ? 'bg-primary text-on-primary border-primary'
-                  : 'bg-surface-container-lowest text-on-surface-variant border-outline-variant hover:bg-surface-container'
-              }`}
-            >
-              All
-            </button>
-            <button
-              type="button"
-              onClick={() => selectStatus('attention')}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors duration-150 cursor-pointer ${
-                statusFilter === 'attention'
-                  ? 'bg-primary text-on-primary border-primary'
-                  : 'bg-surface-container-lowest text-on-surface-variant border-outline-variant hover:bg-surface-container'
-              }`}
-            >
-              Needs attention
-            </button>
-            <button
-              type="button"
-              onClick={() => selectStatus('blocked')}
-              className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors duration-150 cursor-pointer ${
-                statusFilter === 'blocked'
-                  ? 'bg-primary text-on-primary border-primary'
-                  : 'bg-surface-container-lowest text-on-surface-variant border-outline-variant hover:bg-surface-container'
-              }`}
-            >
-              Blocked
-            </button>
+            {(
+              [
+                { id: 'all', label: 'All' },
+                { id: 'attention', label: 'Needs attention' },
+                { id: 'blocked', label: 'Blocked' },
+                { id: 'done', label: 'Done' },
+                { id: 'snoozed', label: 'Snoozed' },
+              ] as const
+            ).map((chip) => (
+              <button
+                key={chip.id}
+                type="button"
+                onClick={() => selectStatus(chip.id)}
+                className={`px-3 py-1.5 rounded-full text-xs font-semibold border transition-colors duration-150 cursor-pointer ${
+                  statusFilter === chip.id
+                    ? 'bg-primary text-on-primary border-primary'
+                    : 'bg-surface-container-lowest text-on-surface-variant border-outline-variant hover:bg-surface-container'
+                }`}
+              >
+                {chip.label}
+              </button>
+            ))}
 
             <button
               type="button"
@@ -214,14 +331,30 @@ export const PriorityFeedPage: React.FC = () => {
       {/* Feed List or Empty State */}
       {filteredAndSorted.length === 0 ? (
         <EmptyState
-          icon={hasActiveFilters ? 'filter_list_off' : 'check_circle'}
+          icon={
+            statusFilter === 'done'
+              ? 'task_alt'
+              : statusFilter === 'snoozed'
+              ? 'schedule'
+              : hasActiveFilters
+              ? 'filter_list_off'
+              : 'check_circle'
+          }
           title={
-            hasActiveFilters
+            statusFilter === 'done'
+              ? 'No completed items yet'
+              : statusFilter === 'snoozed'
+              ? 'No snoozed items'
+              : hasActiveFilters
               ? 'No items match these filters'
               : 'Nothing needs your attention right now'
           }
           description={
-            hasActiveFilters
+            statusFilter === 'done'
+              ? 'Items you mark done will appear here so you can review or reopen them.'
+              : statusFilter === 'snoozed'
+              ? 'Items you snooze will appear here until their return time passes.'
+              : hasActiveFilters
               ? 'Try clearing your active filters or switching to another demo scenario.'
               : 'All items in this scenario have been triaged or resolved.'
           }
@@ -252,6 +385,8 @@ export const PriorityFeedPage: React.FC = () => {
               source={item.source}
               age={item.age}
               evidence={item.evidence}
+              mode={cardMode}
+              snoozedUntil={getSnoozedUntil(item.id, item.evidence)}
             />
           ))}
         </div>

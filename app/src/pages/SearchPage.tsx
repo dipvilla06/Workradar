@@ -2,9 +2,9 @@ import React, { useEffect, useMemo, useRef, useState } from 'react';
 import { Link, useSearchParams } from 'react-router-dom';
 import { useScenario } from '../context/ScenarioContext';
 import { formatShortDate, getDemoDay } from '../data/demoDate';
-import { SourceTag, StatusChip, type SourceKind } from '../components/SharedUI';
+import { AssigneeChip, SourceTag, StatusChip, type SourceKind } from '../components/SharedUI';
 import { EmptyState } from '../components/StateViews';
-import type { DailyBrief } from '../data/types';
+import type { DailyBrief, EvidenceRef } from '../data/types';
 
 const RECENT_STORAGE_KEY = 'workradar:recent-searches';
 
@@ -22,14 +22,16 @@ interface SearchRecord {
   timestamp: string;
   dateLabel: string;
   badgeText?: string;
+  evidenceRef: EvidenceRef;
   relatedItemId?: string;
+  relatedEvidence?: EvidenceRef[];
 }
 
-function findRelatedBriefId(
+function findRelatedBriefItem(
   brief: DailyBrief,
   type: 'slack' | 'jira' | 'github' | 'email',
   id: string
-): string | undefined {
+): { id: string; evidence: EvidenceRef[] } | undefined {
   const lists = [
     brief.priority_feed,
     brief.top_work,
@@ -40,7 +42,7 @@ function findRelatedBriefId(
   for (const list of lists) {
     for (const item of list) {
       if (item.evidence.some((e) => e.type === type && String(e.id) === String(id))) {
-        return item.id;
+        return { id: item.id, evidence: item.evidence };
       }
     }
   }
@@ -78,7 +80,7 @@ const HighlightText: React.FC<{ text: string; query: string }> = ({ text, query 
 
 export const SearchPage: React.FC = () => {
   const [searchParams, setSearchParams] = useSearchParams();
-  const { rawData, brief } = useScenario();
+  const { rawData, brief, getAssignee } = useScenario();
   const inputRef = useRef<HTMLInputElement>(null);
 
   const [query, setQuery] = useState<string>(() => searchParams.get('q') ?? '');
@@ -136,6 +138,7 @@ export const SearchPage: React.FC = () => {
         : pr.status === 'open'
         ? 'open_prs'
         : 'discussions';
+      const rel = findRelatedBriefItem(brief, 'github', String(pr.pr_number));
       records.push({
         uid: `gh-${pr.pr_number}`,
         source: 'GitHub',
@@ -147,12 +150,15 @@ export const SearchPage: React.FC = () => {
         timestamp: pr.created_at,
         dateLabel: formatDateLabel(pr.created_at),
         badgeText: isBlocker ? 'Blocked' : pr.approvals === 0 ? '0 reviews' : pr.status,
-        relatedItemId: findRelatedBriefId(brief, 'github', String(pr.pr_number)),
+        evidenceRef: { type: 'github', id: String(pr.pr_number) },
+        relatedItemId: rel?.id,
+        relatedEvidence: rel?.evidence,
       });
     }
 
     for (const t of rawData.jira) {
       const group: SearchGroup = t.status === 'Blocked' ? 'blockers' : 'discussions';
+      const rel = findRelatedBriefItem(brief, 'jira', t.key);
       records.push({
         uid: `jira-${t.key}`,
         source: 'Jira',
@@ -164,13 +170,16 @@ export const SearchPage: React.FC = () => {
         timestamp: t.updated_at,
         dateLabel: formatDateLabel(t.updated_at),
         badgeText: t.status === 'Blocked' ? 'Blocked' : undefined,
-        relatedItemId: findRelatedBriefId(brief, 'jira', t.key),
+        evidenceRef: { type: 'jira', id: t.key },
+        relatedItemId: rel?.id,
+        relatedEvidence: rel?.evidence,
       });
     }
 
     for (const m of rawData.slack) {
       if (m.is_bot) continue;
       const isBlocker = m.tags.includes('blocker') || m.tags.includes('explicit-blocker');
+      const rel = findRelatedBriefItem(brief, 'slack', m.id);
       records.push({
         uid: `slk-${m.id}`,
         source: 'Slack',
@@ -182,11 +191,14 @@ export const SearchPage: React.FC = () => {
         timestamp: m.timestamp,
         dateLabel: formatDateLabel(m.timestamp),
         badgeText: isBlocker ? 'Blocked' : undefined,
-        relatedItemId: findRelatedBriefId(brief, 'slack', m.id),
+        evidenceRef: { type: 'slack', id: m.id },
+        relatedItemId: rel?.id,
+        relatedEvidence: rel?.evidence,
       });
     }
 
     for (const e of rawData.emails) {
+      const rel = findRelatedBriefItem(brief, 'email', e.id);
       records.push({
         uid: `eml-${e.id}`,
         source: 'Email',
@@ -197,7 +209,9 @@ export const SearchPage: React.FC = () => {
         person: e.from_name,
         timestamp: e.timestamp,
         dateLabel: formatDateLabel(e.timestamp),
-        relatedItemId: findRelatedBriefId(brief, 'email', e.id),
+        evidenceRef: { type: 'email', id: e.id },
+        relatedItemId: rel?.id,
+        relatedEvidence: rel?.evidence,
       });
     }
 
@@ -266,6 +280,10 @@ export const SearchPage: React.FC = () => {
 
         <div className="space-y-2.5">
           {items.slice(0, 25).map((r) => {
+            const assignee = getAssignee(
+              r.relatedItemId ?? r.uid,
+              r.relatedEvidence ?? [r.evidenceRef]
+            );
             const cardBody = (
               <div className="rounded-xl border border-outline-variant bg-surface-container-lowest p-4 space-y-1.5 hover:border-primary/50 transition-colors duration-150">
                 <div className="flex flex-wrap items-center justify-between gap-2">
@@ -288,9 +306,10 @@ export const SearchPage: React.FC = () => {
                 </p>
 
                 <div className="flex flex-wrap items-center justify-between gap-2 pt-1">
-                  <div className="flex items-center gap-2.5">
+                  <div className="flex flex-wrap items-center gap-2.5">
                     <SourceTag label={r.sourceId} />
                     <span className="text-xs font-medium text-on-surface">{r.person}</span>
+                    {assignee && <AssigneeChip name={assignee} />}
                   </div>
                   {r.relatedItemId && (
                     <span className="text-xs font-semibold text-primary">View brief item →</span>

@@ -144,6 +144,21 @@ export function formatDemoDate(isoDate: string): string {
   return `${WEEKDAYS_SHORT[d.getUTCDay()]} ${d.getUTCDate()} ${MONTHS_SHORT[d.getUTCMonth()]} ${d.getUTCFullYear()}`;
 }
 
+/** Formats a local epoch ms timestamp as "Sat 5 Dec 2026 9:00 AM" (no commas). */
+export function formatSnoozeReturnTime(timestampMs: number): string {
+  const d = new Date(timestampMs);
+  if (Number.isNaN(d.getTime())) return '';
+  const y = d.getFullYear();
+  const m = String(d.getMonth() + 1).padStart(2, '0');
+  const day = String(d.getDate()).padStart(2, '0');
+  const dateStr = formatDemoDate(`${y}-${m}-${day}`);
+  const rawHours = d.getHours();
+  const ampm = rawHours >= 12 ? 'PM' : 'AM';
+  const hours12 = rawHours % 12 || 12;
+  const minutes = String(d.getMinutes()).padStart(2, '0');
+  return `${dateStr} ${hours12}:${minutes} ${ampm}`;
+}
+
 /** Formats YYYY-MM-DD as short "2 Dec" (used in text placeholders and Today filter). */
 export function formatShortDate(isoDate: string): string {
   const d = parseUtcDate(isoDate);

@@ -2,12 +2,18 @@ import React, { useMemo } from 'react';
 import { Link, useNavigate, useParams } from 'react-router-dom';
 import { useScenario } from '../context/ScenarioContext';
 import {
+  AssigneeChip,
+  AssignMenuButton,
   DismissButton,
   FeedbackButtons,
+  initials,
+  MarkDoneButton,
+  SnoozeMenuButton,
   SourceTag,
   StatusChip,
   type ItemStatus,
 } from '../components/SharedUI';
+import { formatSnoozeReturnTime } from '../data/demoDate';
 import { EmptyState } from '../components/StateViews';
 import type { DailyBrief, EvidenceRef } from '../data/types';
 
@@ -112,19 +118,20 @@ function formatTs(ts: string): string {
   });
 }
 
-function initials(name: string): string {
-  return name
-    .split(' ')
-    .map((p) => p[0])
-    .join('')
-    .slice(0, 2)
-    .toUpperCase();
-}
-
 export const ItemDetailsPage: React.FC = () => {
   const { id } = useParams<{ id: string }>();
   const navigate = useNavigate();
-  const { brief, rawData, markNotBlocked, isPersonNotBlocked } = useScenario();
+  const {
+    brief,
+    rawData,
+    markNotBlocked,
+    isPersonNotBlocked,
+    getAssignee,
+    isItemDone,
+    getSnoozedUntil,
+    reopenItem,
+    unsnoozeItem,
+  } = useScenario();
 
   const decodedId = id ? decodeURIComponent(id) : '';
   const item = useMemo(() => resolveBriefItem(brief, decodedId), [brief, decodedId]);
@@ -265,6 +272,9 @@ export const ItemDetailsPage: React.FC = () => {
     brief.blocked.find((b) => b.person === item.person)?.id ??
     item.id;
   const alreadyMarkedNotBlocked = isPersonNotBlocked(blockedIdToMark);
+  const assignee = getAssignee(item.id, item.evidence);
+  const done = isItemDone(item.id, item.evidence);
+  const snoozedUntil = getSnoozedUntil(item.id, item.evidence);
 
   const handleBack = () => {
     if (window.history.length > 1) {
@@ -301,6 +311,17 @@ export const ItemDetailsPage: React.FC = () => {
                 • Rank #{item.rank}
               </span>
             )}
+            {done && (
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-success-container text-on-success-container">
+                Done
+              </span>
+            )}
+            {snoozedUntil && (
+              <span className="inline-flex items-center px-2.5 py-0.5 rounded-full text-[11px] font-semibold bg-surface-container text-on-surface-variant font-mono-num">
+                Returns at {formatSnoozeReturnTime(snoozedUntil)}
+              </span>
+            )}
+            {assignee && <AssigneeChip name={assignee} />}
           </div>
 
           <button
@@ -328,9 +349,53 @@ export const ItemDetailsPage: React.FC = () => {
           </div>
 
           <div className="flex flex-wrap items-center gap-2">
+            <AssignMenuButton
+              itemId={item.id}
+              evidence={item.evidence}
+              label={item.title}
+              compact={false}
+            />
+            {done ? (
+              <button
+                type="button"
+                title="Reopen item — returns to active lists"
+                onClick={() => reopenItem(item.id, item.evidence, item.title)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-xs font-semibold text-primary hover:bg-secondary-container cursor-pointer"
+              >
+                <span className="material-symbols-outlined text-[15px]">restart_alt</span>
+                <span>Reopen</span>
+              </button>
+            ) : (
+              <MarkDoneButton
+                itemId={item.id}
+                evidence={item.evidence}
+                label={item.title}
+                isBlocker={item.isBlocked}
+                compact={false}
+              />
+            )}
+            {snoozedUntil ? (
+              <button
+                type="button"
+                title="Unsnooze — returns item to active lists now"
+                onClick={() => unsnoozeItem(item.id, item.evidence, item.title)}
+                className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-xs font-semibold text-primary hover:bg-secondary-container cursor-pointer"
+              >
+                <span className="material-symbols-outlined text-[15px]">notifications_active</span>
+                <span>Unsnooze</span>
+              </button>
+            ) : (
+              <SnoozeMenuButton
+                itemId={item.id}
+                evidence={item.evidence}
+                label={item.title}
+                compact={false}
+              />
+            )}
             {item.isBlocked && !alreadyMarkedNotBlocked && (
               <button
                 type="button"
+                title="Mark as not actually blocked (false positive)"
                 onClick={() => markNotBlocked(blockedIdToMark, item.person)}
                 className="inline-flex items-center gap-1.5 px-3 py-1.5 rounded-lg border border-outline-variant bg-surface-container-lowest text-xs font-semibold text-on-surface hover:bg-surface-container cursor-pointer"
               >

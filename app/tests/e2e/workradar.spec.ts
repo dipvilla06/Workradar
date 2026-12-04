@@ -310,3 +310,126 @@ test('demoDateOverrideAndNoRawPlaceholders: Monday/Wednesday/Sunday date shifts 
     }
   }
 });
+
+test('assignActionAcrossScreensAndSearch: assign/unassign works on Dashboard, Priority Feed, Item Details, and shows chip on Search', async ({ page }) => {
+  await page.goto('/');
+  const sidebarBadge = page.locator('aside nav a[href="/priority-feed"] span').last();
+  await expect(sidebarBadge).toHaveText('11');
+
+  // Assign first Needs Immediate Attention item (PR #482) to Maya Chen on Dashboard
+  const attSection = page.locator('section', { has: page.getByRole('heading', { name: 'Needs Immediate Attention' }) });
+  await attSection.getByRole('button', { name: /^Assign/ }).first().click();
+  await page.getByRole('menuitem', { name: /Maya Chen/ }).click();
+
+  await expect(attSection.getByText('Assigned to Maya Chen').first()).toBeVisible();
+  // Assigning does not remove item from any list
+  await expect(sidebarBadge).toHaveText('11');
+
+  // Persists across reload
+  await page.reload();
+  await expect(attSection.getByText('Assigned to Maya Chen').first()).toBeVisible();
+
+  // Shows on Priority Feed
+  await page.goto('/priority-feed');
+  await expect(page.getByText('Assigned to Maya Chen').first()).toBeVisible();
+
+  // Shows on Search results
+  await page.goto('/search?q=482');
+  await expect(page.getByText('Assigned to Maya Chen').first()).toBeVisible();
+
+  // Shows on Item Details and can be unassigned
+  await page.goto('/item/rw-pf-1');
+  await expect(page.getByText('Assigned to Maya Chen').first()).toBeVisible();
+  await page.getByRole('button', { name: /^Assign/ }).click();
+  await page.getByRole('menuitem', { name: 'Unassign' }).click();
+  await expect(page.getByText('Assigned to Maya Chen')).toHaveCount(0);
+
+  // Assign on Priority Feed and verify Reset demo clears it
+  await page.goto('/priority-feed');
+  await page.getByRole('button', { name: /^Assign/ }).first().click();
+  await page.getByRole('menuitem', { name: /Devon Brooks/ }).click();
+  await expect(page.getByText('Assigned to Devon Brooks').first()).toBeVisible();
+
+  await page.getByRole('button', { name: 'Reset demo' }).click();
+  await expect(page.getByText('Assigned to Devon Brooks')).toHaveCount(0);
+});
+
+test('markDoneReopenAndCountsConsistency: Mark done and Reopen sync counts across Dashboard, Priority Feed, and Item Details in all 3 scenarios', async ({ page }) => {
+  for (const scen of SCENARIOS) {
+    await page.goto('/');
+    await page.getByLabel('Scenario:').selectOption(scen.id);
+    const sidebarBadge = page.locator('aside nav a[href="/priority-feed"] span').last();
+    await expect(sidebarBadge).toHaveText(String(scen.counts.feed));
+
+    // Mark done on Dashboard (Top Work Today first item)
+    const topWorkSection = page.locator('section', { has: page.getByRole('heading', { name: 'Top Work Today' }) });
+    await topWorkSection.getByRole('button', { name: /Mark done/i }).first().click();
+    await expect(page.getByRole('status')).toContainText('Marked done');
+    await expect(page.getByRole('button', { name: 'Undo' })).toBeVisible();
+
+    const expectedAfterDone = scen.counts.feed - 1;
+    await expect(sidebarBadge).toHaveText(String(expectedAfterDone));
+
+    // Priority Feed active count matches sidebar badge
+    await page.goto('/priority-feed');
+    await expect(page.getByText(`${expectedAfterDone} ${expectedAfterDone === 1 ? 'item' : 'items'}`)).toBeVisible();
+
+    // Done filter chip shows completed item with Reopen button
+    await page.getByRole('button', { name: 'Done', exact: true }).click();
+    await expect(page.getByText('1 item')).toBeVisible();
+    await page.getByRole('button', { name: 'Reopen' }).first().click();
+
+    await page.getByRole('button', { name: 'All', exact: true }).click();
+    await expect(sidebarBadge).toHaveText(String(scen.counts.feed));
+    await expect(page.getByText(`${scen.counts.feed} items`)).toBeVisible();
+  }
+
+  // Also test Mark done on a blocked person card (Dashboard) and on Item Details
+  await page.goto('/');
+  await page.getByLabel('Scenario:').selectOption('release-week');
+  const blkSection = page.locator('section', { has: page.getByRole('heading', { name: 'Who Is Blocked' }) });
+  await blkSection.getByRole('button', { name: /Mark done/i }).first().click();
+  await expect(blkSection.getByText('Rahul Sharma')).toBeVisible();
+
+  await page.goto('/item/rw-pf-1');
+  await page.getByRole('button', { name: /Mark done/i }).click();
+  await expect(page.getByRole('button', { name: 'Reopen' })).toBeVisible();
+  await page.getByRole('button', { name: 'Reopen' }).click();
+  await expect(page.getByRole('button', { name: /Mark done/i })).toBeVisible();
+});
+
+test('snoozeUnsnoozeAndCountsConsistency: Snooze and Unsnooze work on Dashboard, Priority Feed, and Item Details', async ({ page }) => {
+  await page.goto('/');
+  const sidebarBadge = page.locator('aside nav a[href="/priority-feed"] span').last();
+  await expect(sidebarBadge).toHaveText('11');
+
+  // Snooze first Needs Immediate Attention item on Dashboard
+  const attSection = page.locator('section', { has: page.getByRole('heading', { name: 'Needs Immediate Attention' }) });
+  await attSection.getByRole('button', { name: 'Snooze' }).first().click();
+  await page.getByRole('menuitem', { name: 'Until tomorrow 9 AM' }).click();
+  await expect(sidebarBadge).toHaveText('10');
+
+  // Priority Feed shows 10 active items and 1 snoozed item with "Returns at <time>" (no commas)
+  await page.goto('/priority-feed');
+  await expect(page.getByText('10 items')).toBeVisible();
+
+  await page.getByRole('button', { name: 'Snoozed', exact: true }).click();
+  await expect(page.getByText('1 item')).toBeVisible();
+  const returnsBadge = page.getByText(/^Returns at /).first();
+  await expect(returnsBadge).toBeVisible();
+  const returnsText = await returnsBadge.innerText();
+  expect(returnsText).not.toContain(',');
+
+  // Unsnooze restores item and count
+  await page.getByRole('button', { name: 'Unsnooze' }).first().click();
+  await expect(sidebarBadge).toHaveText('11');
+
+  // Snooze & Unsnooze on Item Details
+  await page.goto('/item/rw-pf-2');
+  await page.getByRole('button', { name: 'Snooze' }).click();
+  await page.getByRole('menuitem', { name: '1 hour' }).click();
+  await expect(page.getByText(/^Returns at /)).toBeVisible();
+  await expect(sidebarBadge).toHaveText('10');
+  await page.getByRole('button', { name: 'Unsnooze' }).click();
+  await expect(sidebarBadge).toHaveText('11');
+});
